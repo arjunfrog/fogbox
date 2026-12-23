@@ -1,16 +1,16 @@
 {
   "name": "Weekender",
   "blurb": "Point, shoot, get the prints back on Thursday.",
-  "films": ["apricot-200", "harbour-400", "poppy-100", "rosewater", "soot-400"],
+  "films": ["spruce-200", "apricot-200", "harbour-400", "poppy-100", "rosewater", "soot-400"],
   "aspects": [[3, 2], [4, 3], [1, 1], [16, 9]],
   "focals": [28, 35, 50],
   "lens": {
-    "softness": 0.9,
-    "edgeSoftness": 1.4,
-    "vignette": 0.65,
-    "vignetteShape": 2.6,
-    "fringing": 0.7,
-    "bloom": 0.1
+    "softness": 2.4,
+    "edgeSoftness": 0,
+    "vignette": 1.33,
+    "vignetteShape": 2.1,
+    "fringing": 0,
+    "bloom": 0
   },
   "leaks": { "chance": 0.12, "strength": 0.7 },
   "debris": { "dust": 0.18, "hairs": 0.05 },

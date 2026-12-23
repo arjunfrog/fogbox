@@ -1,0 +1,28 @@
+{
+  "name": "Spruce 200",
+  "note": "Cool green shadows that never go fully black. Coarse in the dark, clean in the light.",
+  "iso": 200,
+  "label": ["#2D4A48", "#B9C7BE", "#E4E7DF"],
+  "couplers": [0.999, -0.007, 0.009, -0.005, 0.991, 0.014, -0.02, -0.001, 1.022],
+  "curve": {
+    "contrast": [0.197, 0.178, 0.174],
+    "grey": [0.547, 0.598, 0.551],
+    "black": [0.09, 0.196, 0.141],
+    "white": [0.99, 1.0, 0.926],
+    "toe": 1.53,
+    "shoulder": 6.0
+  },
+  "saturation": 1.098,
+  "shadowTint": [-0.05, -0.119, -0.026],
+  "highlightTint": [-0.047, -0.056, 0.028],
+  "hues": [
+    { "hue": 1.7, "saturation": -0.05, "lightness": 0.02 },
+    { "hue": -2.6, "saturation": 0.15, "lightness": -0.2 },
+    { "hue": -7.9, "saturation": 0.04, "lightness": 0.16 },
+    { "hue": 1.6, "saturation": -0.22, "lightness": 0.09 },
+    { "hue": -7.4, "saturation": 0.05, "lightness": 0.1 },
+    { "hue": -2.3, "saturation": -0.19, "lightness": 0.24 }
+  ],
+  "grain": { "amount": 0.034, "size": 15, "chroma": 0.25, "shadows": 1 },
+  "halation": { "amount": 0 }
+}

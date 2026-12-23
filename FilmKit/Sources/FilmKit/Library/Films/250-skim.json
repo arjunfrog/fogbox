@@ -1,0 +1,29 @@
+{
+  "name": "Skim",
+  "note": "Instant film with the cream taken off. Cool, soft and a little faded.",
+  "iso": 800,
+  "kind": "instant",
+  "label": ["#8FA0B3", "#E3E1E4", "#2A1A10"],
+  "couplers": [1.029, -0.029, 0.0, 0.01, 1.006, -0.017, -0.006, -0.003, 1.009],
+  "curve": {
+    "contrast": [0.285, 0.208, 0.218],
+    "grey": [0.565, 0.539, 0.671],
+    "black": [0.085, 0.101, 0.076],
+    "white": [0.992, 0.806, 0.966],
+    "toe": 2.33,
+    "shoulder": 2.58
+  },
+  "saturation": 0.591,
+  "shadowTint": [0.008, -0.049, -0.093],
+  "highlightTint": [-0.075, 0.052, -0.035],
+  "hues": [
+    { "hue": 15.6, "saturation": 0.63, "lightness": 0.07 },
+    { "hue": -6.4, "saturation": 0.45, "lightness": -0.12 },
+    { "hue": -3.7, "saturation": 0.31, "lightness": -0.47 },
+    { "hue": 4.4, "saturation": -0.03, "lightness": 0.1 },
+    { "hue": -12.8, "saturation": 0.24, "lightness": 0.24 },
+    { "hue": 14.1, "saturation": -0.01, "lightness": 0.51 }
+  ],
+  "grain": { "amount": 0.0175, "size": 47, "chroma": 0.38, "shadows": 0.1 },
+  "halation": { "amount": 0 }
+}

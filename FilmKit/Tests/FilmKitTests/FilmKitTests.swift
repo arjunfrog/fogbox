@@ -8,7 +8,7 @@ import Testing
 
     @Test func everyFileLoads() {
         #expect(library.cameras.count == 26)
-        #expect(library.films.count == 21)
+        #expect(library.films.count == 25)
     }
 
     @Test func couplersKeepGreyNeutral() {
@@ -88,9 +88,11 @@ import Testing
         return Negative(texture: try darkroom.load(g.makeImage()!))
     }
 
-    private func grey(_ v: CGFloat, _ w: Int = 240, _ h: Int = 160) throws -> Negative {
+    private func grey(_ v: CGFloat) throws -> Negative { try flat(v, v, v) }
+
+    private func flat(_ red: CGFloat, _ green: CGFloat, _ blue: CGFloat, _ w: Int = 240, _ h: Int = 160) throws -> Negative {
         let g = CGContext(data: nil, width: w, height: h, bitsPerComponent: 8, bytesPerRow: 0, space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue)!
-        g.setFillColor(red: v, green: v, blue: v, alpha: 1)
+        g.setFillColor(red: red, green: green, blue: blue, alpha: 1)
         g.fill(CGRect(x: 0, y: 0, width: w, height: h))
         return Negative(texture: try darkroom.load(g.makeImage()!))
     }
@@ -119,6 +121,27 @@ import Testing
         let up = pixel(try plain(grey(0.35)) { $0.exposure = 1 }, 0.5, 0.5).x
         // One stop over sRGB 0.35 is sRGB 0.49 in linear light.
         #expect(abs(up - base - 36) <= 6, "\(base) to \(up)")
+    }
+
+    @Test func vividColoursKeepTheirHue() throws {
+        let p = pixel(try plain(flat(0.5, 1, 0)), 0.5, 0.5)
+        #expect(abs(p.x - 128) <= 10, "\(p)")
+    }
+
+    /// Selective colour must not split almost grey areas into patches.
+    @Test func almostGreyStaysEven() throws {
+        let nearly: [(CGFloat, CGFloat, CGFloat)] = [(122, 118, 114), (118, 122, 114), (114, 122, 118), (114, 118, 122), (122, 114, 118)]
+        for film in library.films {
+            let levels = try nearly.map { c in
+                let camera = library.camera("plain")
+                var r = Recipe(camera: camera, film: film, seed: 1)
+                r.grain = 0
+                let image = try darkroom.print([flat(c.0 / 255, c.1 / 255, c.2 / 255)], camera: camera, film: film, recipe: r, longEdge: 240)
+                let p = pixel(image, 0.5, 0.5)
+                return (p.x + p.y + p.z) / 3
+            }
+            #expect(levels.max()! - levels.min()! <= 12, "\(film.id): \(levels)")
+        }
     }
 
     /// A stored picture that needs turning must come out upright.
@@ -177,7 +200,7 @@ import Testing
     }
 
     @Test func sameSeedSamePrint() throws {
-        let camera = library.camera("weekender"), film = library.film("marigold-200")
+        let camera = library.camera("weekender"), film = library.film("apricot-200")
         let n = try quarters()
         let date = Date(timeIntervalSince1970: 0)
         func data(_ seed: UInt32) throws -> Data {

@@ -1,16 +1,16 @@
 {
   "name": "Paloma",
   "blurb": "A pocket rangefinder that flatters everyone.",
-  "films": ["linen-160", "apricot-200", "poppy-100", "quartz-100"],
+  "films": ["marlin-400", "linen-160", "apricot-200", "poppy-100", "quartz-100"],
   "aspects": [[3, 2], [4, 3], [1, 1], [16, 9]],
   "focals": [35, 40, 50],
   "lens": {
-    "softness": 0.6,
-    "edgeSoftness": 0.7,
-    "vignette": 0.35,
-    "vignetteShape": 2.8,
-    "fringing": 0.25,
-    "bloom": 0.09
+    "softness": 0.25,
+    "edgeSoftness": 0,
+    "vignette": 0.62,
+    "vignetteShape": 2.4,
+    "fringing": 0,
+    "bloom": 0
   },
   "debris": { "dust": 0.05 },
   "stamp": { "style": "segment", "size": 0.028 }

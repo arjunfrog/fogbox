@@ -1,0 +1,28 @@
+{
+  "name": "Marlin 400",
+  "note": "Steel blue greys over warm blacks, and reds that lean to orange.",
+  "iso": 400,
+  "label": ["#5E7F92", "#1B0D06", "#E2662E"],
+  "couplers": [1.031, -0.031, -0.0, -0.015, 1.037, -0.023, 0.016, 0.008, 0.976],
+  "curve": {
+    "contrast": [0.186, 0.133, 0.148],
+    "grey": [0.485, 0.594, 0.588],
+    "black": [0.0, 0.204, 0.037],
+    "white": [0.869, 0.881, 0.89],
+    "toe": 5.82,
+    "shoulder": 5.28
+  },
+  "saturation": 1.32,
+  "shadowTint": [0.12, -0.12, -0.036],
+  "highlightTint": [0.052, 0.03, 0.034],
+  "hues": [
+    { "hue": 22.2, "saturation": 0.2, "lightness": -0.43 },
+    { "hue": -10.5, "saturation": 0.1, "lightness": -0.11 },
+    { "hue": 4.7, "saturation": -0.41, "lightness": -0.43 },
+    { "hue": 7.0, "saturation": -0.32, "lightness": 0.07 },
+    { "hue": -27.9, "saturation": -0.07, "lightness": -0.27 },
+    { "hue": 22.6, "saturation": -0.4, "lightness": 0.17 }
+  ],
+  "grain": { "amount": 0.027, "size": 26, "chroma": 0.42, "shadows": 0 },
+  "halation": { "amount": 0 }
+}

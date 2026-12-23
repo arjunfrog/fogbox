@@ -23,14 +23,14 @@
 
 Pick a camera, load a film, take the picture. The viewfinder shows the finished look live, so what you see is what you get.
 
-Fogbox is an open source alternative to closed apps such as Dazz Cam. It covers the same ground, but the name, interface, camera drawings and film looks were all made for this project.
+Fogbox is an open source alternative to closed apps such as Dazz Cam. It covers the same ground, but the name, interface, camera drawings and renderer were all made for this project. Four of the films were tuned to [match test charts exported from Dazz Cam](docs/research.md#measured-from-exported-charts). The other 21 are our own.
 
 Every camera is included. There is no account, no subscription, no ads and no tracking, and the app makes no network requests of its own.
 
 ## Highlights
 
 - **26 cameras.** 35mm, medium format, toy, disposable, half frame, slide, instant, early digital, 8mm, 16mm, cinema and tape.
-- **21 films and sensors.** Each with its own curves, colour, grain and glow.
+- **25 films and sensors.** Each with its own curves, colour, grain and glow.
 - **Live viewfinder.** Frames, grain and light leaks are drawn while you compose.
 - **Kept negatives.** Develop a picture again later with another film, exposure or white balance.
 - **A darkroom.** Curves, tone, selective colour, and presets you can save.
@@ -83,7 +83,7 @@ Every camera is included. There is no account, no subscription, no ads and no tr
 </details>
 
 <details>
-<summary><b>All 21 films and sensors</b></summary>
+<summary><b>All 25 films and sensors</b></summary>
 
 | Film | |
 | --- | --- |
@@ -108,6 +108,10 @@ Every camera is included. There is no account, no subscription, no ads and no tr
 | **Keypad** | Flip phone sensor. Green cast, crushed range, all charm. |
 | **Oxide** | Consumer video tape, copied once. Faded reds, heavy blues, soft everything. |
 | **Metal Tape** | Digital camcorder tape. Crisp, cool and slightly overcooked. |
+| **Spruce 200** | Cool green shadows that never go fully black. Coarse in the dark, clean in the light. |
+| **Marlin 400** | Steel blue greys over warm blacks, and reds that lean to orange. |
+| **Damson 100** | Violet greys, olive blacks and hardly any grain. Likes flat light. |
+| **Skim** | Instant film with the cream taken off. Cool, soft and a little faded. |
 
 </details>
 
@@ -119,7 +123,7 @@ Every camera is included. There is no account, no subscription, no ads and no tr
 | ✅ App in the iPhone simulator | Covered by UI tests, with sample pictures |
 | 🧪 Real iPhones | Not tried yet: focus, exposure, flash, RAW, sound, heat |
 | 🧪 iPad | Builds, but has not been tried |
-| 🚧 Film looks | Made by eye, not measured from real film |
+| 🧪 Film looks | Four films measured against Dazz Cam charts, 21 made by eye. None measured from real film |
 | 🚧 Lock Screen launch, collages, depth-based 3D | Not built |
 
 There is no App Store or TestFlight build yet. For now you build it yourself.

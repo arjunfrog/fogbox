@@ -1,0 +1,28 @@
+{
+  "name": "Damson 100",
+  "note": "Violet greys, olive blacks and hardly any grain. Likes flat light.",
+  "iso": 100,
+  "label": ["#6B5B73", "#1C1704", "#DADADC"],
+  "couplers": [1.045, -0.038, -0.007, 0.022, 0.959, 0.019, 0.015, -0.006, 0.991],
+  "curve": {
+    "contrast": [0.225, 0.151, 0.162],
+    "grey": [0.465, 0.475, 0.471],
+    "black": [0.044, 0.15, 0.062],
+    "white": [0.895, 0.854, 0.803],
+    "toe": 2.94,
+    "shoulder": 5.68
+  },
+  "saturation": 0.74,
+  "shadowTint": [0.036, -0.119, -0.119],
+  "highlightTint": [-0.029, 0.054, 0.12],
+  "hues": [
+    { "hue": 11.9, "saturation": 0.62, "lightness": 0.07 },
+    { "hue": 1.5, "saturation": 0.52, "lightness": 0.35 },
+    { "hue": 6.3, "saturation": 0.19, "lightness": 0.39 },
+    { "hue": -6.2, "saturation": 0.08, "lightness": 0.43 },
+    { "hue": -15.5, "saturation": 0.68, "lightness": 0.56 },
+    { "hue": -20.7, "saturation": 0.49, "lightness": 0.56 }
+  ],
+  "grain": { "amount": 0.0135, "size": 52, "chroma": 0.3, "shadows": 0.2 },
+  "halation": { "amount": 0 }
+}

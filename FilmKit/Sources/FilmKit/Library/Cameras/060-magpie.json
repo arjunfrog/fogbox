@@ -1,0 +1,19 @@
+{
+  "name": "Magpie",
+  "blurb": "Plastic lens, square frame. Sharp in the middle if you are lucky.",
+  "films": ["linen-160", "switchback", "poppy-100", "soot-400"],
+  "aspects": [[1, 1]],
+  "gate": 56,
+  "focals": [35, 50],
+  "lens": {
+    "softness": 1.6,
+    "edgeSoftness": 9,
+    "vignette": 2.3,
+    "vignetteShape": 2.7,
+    "fringing": 3.0,
+    "distortion": 0.09,
+    "bloom": 0.2
+  },
+  "leaks": { "chance": 0.4, "strength": 0.9, "hue": -0.15 },
+  "debris": { "dust": 0.2, "hairs": 0.08 }
+}

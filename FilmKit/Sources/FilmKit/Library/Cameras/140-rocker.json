@@ -1,0 +1,13 @@
+{
+  "name": "Rocker",
+  "blurb": "Two lenses, one loop. Slide sideways while it shoots.",
+  "medium": "wiggle",
+  "films": ["harbour-400", "poppy-100", "apricot-200"],
+  "aspects": [[3, 4], [1, 1]],
+  "gate": 18,
+  "focals": [35, 50],
+  "keepsNegative": false,
+  "lens": { "softness": 1.4, "edgeSoftness": 2.0, "vignette": 0.8, "fringing": 1.0, "bloom": 0.11 },
+  "leaks": { "chance": 0.1, "strength": 0.5 },
+  "debris": { "dust": 0.2 }
+}

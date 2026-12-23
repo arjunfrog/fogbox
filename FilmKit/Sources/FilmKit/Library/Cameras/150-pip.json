@@ -1,0 +1,25 @@
+{
+  "name": "Pip",
+  "blurb": "Card-sized instant prints. Shake if you must.",
+  "group": "instant",
+  "films": ["chalk", "custard", "soot-400"],
+  "aspects": [[62, 46]],
+  "gate": 62,
+  "focals": [35, 50],
+  "lens": {
+    "softness": 2.1,
+    "edgeSoftness": 2.4,
+    "vignette": 0.75,
+    "vignetteShape": 2.0,
+    "fringing": 1.0,
+    "bloom": 0.16,
+    "bias": 0.1,
+    "flashFalloff": 1.6
+  },
+  "frame": {
+    "style": "instant",
+    "border": [0.115, 0.065, 0.27, 0.065],
+    "corner": 0.006,
+    "color": [0.958, 0.956, 0.948]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Plain",
+  "note": "No film at all. Neutral colour with the phone's sharpening taken off.",
+  "iso": 100,
+  "kind": "sensor",
+  "label": ["#E9E6DF", "#8C8A85"],
+  "curve": {
+    "contrast": [0.166, 0.166, 0.166],
+    "grey": [0.462, 0.462, 0.462],
+    "black": [0.0, 0.0, 0.0],
+    "white": [1.0, 1.0, 1.0],
+    "toe": 2.6,
+    "shoulder": 2.4
+  },
+  "grain": { "amount": 0.0 },
+  "halation": { "amount": 0.0 }
+}

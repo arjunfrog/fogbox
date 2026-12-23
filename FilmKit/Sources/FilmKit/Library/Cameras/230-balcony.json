@@ -1,0 +1,14 @@
+{
+  "name": "Balcony",
+  "blurb": "Wide screen, warm faces, teal nights.",
+  "group": "video",
+  "medium": "video",
+  "films": ["matinee", "nocturne-800", "daylight-250"],
+  "aspects": [[2.39, 1], [16, 9]],
+  "gate": 24.9,
+  "focals": [24, 35, 50, 77],
+  "keepsNegative": false,
+  "lens": { "softness": 0.8, "edgeSoftness": 1.0, "vignette": 0.55, "fringing": 0.4, "bloom": 0.16 },
+  "debris": { "dust": 0.04 },
+  "motion": { "fps": 24, "weave": 0.5, "flicker": 0.01 }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Apricot 200",
+  "note": "Family album colour. Warm skin, soft cyan skies, a little grain.",
+  "iso": 200,
+  "label": ["#EE9B2D", "#23413A", "#F6E7C8"],
+  "balance": [0.1, 0.02, -0.16],
+  "couplers": [1.12, -0.09, -0.03, -0.05, 1.08, -0.03, -0.02, -0.12, 1.14],
+  "curve": {
+    "contrast": [0.186, 0.182, 0.178],
+    "grey": [0.478, 0.462, 0.432],
+    "black": [0.038, 0.03, 0.034],
+    "white": [0.985, 0.965, 0.915],
+    "toe": 1.7,
+    "shoulder": 1.9
+  },
+  "saturation": 1.06,
+  "shadowTint": [0.004, 0.004, -0.004],
+  "highlightTint": [0.012, 0.006, -0.018],
+  "hues": [
+    { "hue": 4, "saturation": 0.04, "lightness": 0 },
+    { "hue": -5, "saturation": 0.08, "lightness": 0.02 },
+    { "hue": -10, "saturation": -0.12, "lightness": -0.03 },
+    { "hue": -6, "saturation": -0.08, "lightness": 0.03 },
+    { "hue": -8, "saturation": -0.1, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0.04, "size": 17, "chroma": 0.4, "shadows": 0.35 },
+  "halation": { "amount": 0.14, "radius": 0.22 }
+}

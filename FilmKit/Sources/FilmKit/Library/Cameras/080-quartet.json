@@ -1,0 +1,28 @@
+{
+  "name": "Quartet",
+  "blurb": "Four lenses fire one after another. Movement included.",
+  "films": ["poppy-100", "harbour-400", "switchback"],
+  "aspects": [[3, 2], [1, 1]],
+  "gate": 18,
+  "focals": [28, 35],
+  "exposures": 4,
+  "interval": 0.28,
+  "acceptsImport": false,
+  "lens": {
+    "softness": 1.9,
+    "edgeSoftness": 3.0,
+    "vignette": 0.85,
+    "fringing": 1.3,
+    "distortion": 0.05,
+    "bloom": 0.12
+  },
+  "leaks": { "chance": 0.1, "strength": 0.5 },
+  "debris": { "dust": 0.2 },
+  "frame": {
+    "style": "gate",
+    "border": [0, 0, 0, 0],
+    "color": [0.02, 0.018, 0.016],
+    "gap": 0.012,
+    "corner": 0.02
+  }
+}

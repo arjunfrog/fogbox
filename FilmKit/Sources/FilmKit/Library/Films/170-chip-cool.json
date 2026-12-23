@@ -1,0 +1,29 @@
+{
+  "name": "Cool Chip",
+  "note": "Small sensor from 2004. Blue whites, punchy skies, brittle highlights.",
+  "iso": 80,
+  "kind": "sensor",
+  "label": ["#C6D4E3", "#2F6DB5"],
+  "balance": [-0.1, 0.0, 0.13],
+  "couplers": [1.12, -0.08, -0.04, -0.06, 1.1, -0.04, -0.03, -0.1, 1.13],
+  "curve": {
+    "contrast": [0.2, 0.2, 0.204],
+    "grey": [0.486, 0.494, 0.512],
+    "black": [0.02, 0.022, 0.034],
+    "white": [1, 1, 1],
+    "toe": 2.4,
+    "shoulder": 4.2
+  },
+  "saturation": 1.02,
+  "shadowTint": [-0.004, 0.0, 0.01],
+  "hues": [
+    { "hue": -6, "saturation": 0.06, "lightness": 0.02 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 6, "saturation": 0.0, "lightness": 0.02 },
+    { "hue": 8, "saturation": 0.08, "lightness": 0 },
+    { "hue": 6, "saturation": 0.1, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0 },
+  "halation": { "amount": 0.0 }
+}

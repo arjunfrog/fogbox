@@ -1,0 +1,29 @@
+{
+  "name": "Harbour 400",
+  "note": "Cool drugstore film. Green shadows, clean whites, honest grain.",
+  "iso": 400,
+  "label": ["#2F6C7A", "#E9E4D4", "#E39A4F"],
+  "balance": [-0.1, 0.07, 0.0],
+  "couplers": [1.1, -0.08, -0.02, -0.05, 1.09, -0.04, -0.02, -0.1, 1.12],
+  "curve": {
+    "contrast": [0.186, 0.18, 0.178],
+    "grey": [0.446, 0.47, 0.456],
+    "black": [0.022, 0.046, 0.04],
+    "white": [0.955, 0.975, 0.955],
+    "toe": 1.6,
+    "shoulder": 1.8
+  },
+  "saturation": 1.0,
+  "shadowTint": [-0.012, 0.01, 0.004],
+  "highlightTint": [0.004, 0.008, -0.004],
+  "hues": [
+    { "hue": -3, "saturation": 0.06, "lightness": 0 },
+    { "hue": 6, "saturation": -0.05, "lightness": 0 },
+    { "hue": 12, "saturation": -0.04, "lightness": -0.03 },
+    { "hue": 6, "saturation": 0.02, "lightness": 0 },
+    { "hue": -6, "saturation": -0.04, "lightness": 0 },
+    { "hue": -8, "saturation": -0.12, "lightness": 0 }
+  ],
+  "grain": { "amount": 0.05, "size": 20, "chroma": 0.45, "shadows": 0.45 },
+  "halation": { "amount": 0.12, "radius": 0.22 }
+}

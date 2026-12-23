@@ -1,0 +1,23 @@
+{
+  "name": "Quartz 100",
+  "note": "Black and white with an orange filter. Dark skies, bright faces.",
+  "iso": 100,
+  "kind": "mono",
+  "label": ["#F4F4F2", "#55585C"],
+  "monoMix": [0.62, 0.34, 0.04],
+  "curve": {
+    "contrast": [0.222, 0.222, 0.222],
+    "grey": [0.446, 0.446, 0.446],
+    "black": [0.008, 0.008, 0.008],
+    "white": [0.99, 0.99, 0.99],
+    "toe": 2.1,
+    "shoulder": 2.0
+  },
+  "highlightTint": [0.004, 0.002, -0.006],
+  "grain": { "amount": 0.03, "size": 13, "shadows": 0.3 },
+  "halation": {
+    "amount": 0.05,
+    "radius": 0.2,
+    "tint": [1, 1, 1]
+  }
+}

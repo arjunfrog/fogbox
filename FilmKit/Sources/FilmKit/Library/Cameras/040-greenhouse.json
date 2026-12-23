@@ -1,0 +1,21 @@
+{
+  "name": "Greenhouse",
+  "blurb": "Disposable with a flash. Best after dark, best with friends.",
+  "films": ["harbour-400", "apricot-200", "rosewater"],
+  "aspects": [[3, 2], [4, 3]],
+  "focals": [32],
+  "lens": {
+    "softness": 1.5,
+    "edgeSoftness": 3.6,
+    "vignette": 1.0,
+    "vignetteShape": 2.2,
+    "fringing": 1.4,
+    "distortion": 0.05,
+    "bloom": 0.13,
+    "bias": 0.12,
+    "flashFalloff": 1.9
+  },
+  "leaks": { "chance": 0.16, "strength": 0.6, "hue": 0.1 },
+  "debris": { "dust": 0.32, "hairs": 0.12 },
+  "stamp": { "style": "segment" }
+}

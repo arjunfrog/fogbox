@@ -1,0 +1,30 @@
+{
+  "name": "Reel 8",
+  "blurb": "Home movies. Birthdays, beaches, no sound.",
+  "group": "video",
+  "medium": "video",
+  "films": ["kitchen-40", "daylight-250", "soot-400"],
+  "aspects": [[4, 3]],
+  "gate": 5.8,
+  "focals": [28, 35, 50],
+  "keepsNegative": false,
+  "lens": {
+    "softness": 2.6,
+    "edgeSoftness": 2.4,
+    "vignette": 1.0,
+    "vignetteShape": 2.2,
+    "fringing": 1.0,
+    "bloom": 0.14
+  },
+  "leaks": { "chance": 0.12, "strength": 0.6 },
+  "debris": { "dust": 0.55, "hairs": 0.22, "scratches": 0.55 },
+  "frame": {
+    "style": "gate",
+    "border": [0.012, 0.02, 0.012, 0.16],
+    "corner": 0.09,
+    "wobble": 4,
+    "color": [0.012, 0.01, 0.009],
+    "perforation": true
+  },
+  "motion": { "fps": 18, "weave": 5, "flicker": 0.07, "silent": true }
+}

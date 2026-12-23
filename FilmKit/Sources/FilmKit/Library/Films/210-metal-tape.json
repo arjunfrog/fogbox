@@ -1,0 +1,28 @@
+{
+  "name": "Metal Tape",
+  "note": "Digital camcorder tape. Crisp, cool and slightly overcooked.",
+  "iso": 320,
+  "kind": "tape",
+  "label": ["#D7DADD", "#35506B"],
+  "balance": [-0.05, 0.01, 0.06],
+  "couplers": [1.08, -0.06, -0.02, -0.04, 1.06, -0.02, -0.02, -0.06, 1.08],
+  "curve": {
+    "contrast": [0.194, 0.194, 0.194],
+    "grey": [0.476, 0.482, 0.488],
+    "black": [0.026, 0.03, 0.038],
+    "white": [1, 1, 1],
+    "toe": 2.4,
+    "shoulder": 4.0
+  },
+  "saturation": 0.94,
+  "hues": [
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 4, "saturation": -0.1, "lightness": 0 },
+    { "hue": 2, "saturation": -0.05, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0 },
+  "halation": { "amount": 0 }
+}

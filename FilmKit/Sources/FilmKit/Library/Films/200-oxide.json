@@ -1,0 +1,29 @@
+{
+  "name": "Oxide",
+  "note": "Consumer video tape, copied once. Faded reds, heavy blues, soft everything.",
+  "iso": 320,
+  "kind": "tape",
+  "label": ["#22242B", "#5B6FB3", "#C9C2B2"],
+  "balance": [0.02, 0.0, 0.03],
+  "couplers": [1.02, -0.01, -0.01, -0.01, 1.0, 0.01, 0.0, -0.02, 1.02],
+  "curve": {
+    "contrast": [0.182, 0.182, 0.18],
+    "grey": [0.474, 0.468, 0.482],
+    "black": [0.06, 0.056, 0.076],
+    "white": [0.955, 0.95, 0.955],
+    "toe": 2.0,
+    "shoulder": 3.2
+  },
+  "saturation": 0.86,
+  "shadowTint": [0.004, -0.002, 0.016],
+  "hues": [
+    { "hue": -6, "saturation": 0.05, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": -4, "saturation": -0.2, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 8, "saturation": 0.05, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0 },
+  "halation": { "amount": 0 }
+}

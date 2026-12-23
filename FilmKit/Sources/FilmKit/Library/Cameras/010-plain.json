@@ -1,0 +1,16 @@
+{
+  "name": "Plain",
+  "blurb": "Your phone, minus the processing.",
+  "group": "digital",
+  "films": ["plain", "linen-160", "soot-400"],
+  "aspects": [[4, 3], [3, 2], [1, 1], [16, 9]],
+  "focals": [24, 28, 35, 50, 77],
+  "lens": {
+    "softness": 0.75,
+    "edgeSoftness": 0,
+    "vignette": 0,
+    "fringing": 0,
+    "bloom": 0,
+    "flashFalloff": 0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Flipper",
+  "blurb": "The camera on a phone that also closed.",
+  "group": "digital",
+  "films": ["keypad", "chip-cool"],
+  "aspects": [[4, 3]],
+  "gate": 4,
+  "focals": [35],
+  "lens": { "softness": 2.0, "edgeSoftness": 2.0, "vignette": 0.5, "fringing": 2.0, "bloom": 0.06 },
+  "signal": { "style": "sensor", "lines": 480, "sharpen": 0.9, "chromaNoise": 0.8, "smear": 0.2 }
+}

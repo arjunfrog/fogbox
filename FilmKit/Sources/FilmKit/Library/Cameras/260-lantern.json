@@ -1,0 +1,31 @@
+{
+  "name": "Lantern",
+  "blurb": "A slide projector on a living room wall.",
+  "group": "video",
+  "medium": "video",
+  "films": ["kitchen-40", "vale-50", "rosewater"],
+  "aspects": [[3, 2], [1, 1]],
+  "gate": 36,
+  "focals": [28, 35, 50],
+  "keepsNegative": false,
+  "lens": {
+    "softness": 2.2,
+    "edgeSoftness": 5,
+    "vignette": 1.9,
+    "vignetteShape": 1.7,
+    "fringing": 1.6,
+    "distortion": 0.03,
+    "bloom": 0.3,
+    "bias": 0.25
+  },
+  "leaks": { "chance": 0.2, "strength": 0.5 },
+  "debris": { "dust": 0.7, "hairs": 0.4 },
+  "frame": {
+    "style": "gate",
+    "border": [0.05, 0.05, 0.05, 0.05],
+    "corner": 0.045,
+    "wobble": 1.5,
+    "color": [0.02, 0.016, 0.013]
+  },
+  "motion": { "fps": 24, "weave": 0.7, "flicker": 0.03, "silent": true }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Kitchen 40",
+  "note": "Home movie reversal. Brick reds, buttery light, inky corners.",
+  "iso": 40,
+  "kind": "slide",
+  "label": ["#E9D3A1", "#7A3B2A", "#33524B"],
+  "balance": [0.14, 0.0, -0.18],
+  "couplers": [1.2, -0.15, -0.05, -0.08, 1.12, -0.04, -0.03, -0.16, 1.19],
+  "curve": {
+    "contrast": [0.202, 0.196, 0.19],
+    "grey": [0.472, 0.45, 0.42],
+    "black": [0.032, 0.022, 0.026],
+    "white": [0.975, 0.945, 0.87],
+    "toe": 1.8,
+    "shoulder": 1.7
+  },
+  "saturation": 1.04,
+  "shadowTint": [0.01, 0.0, -0.004],
+  "highlightTint": [0.012, 0.006, -0.022],
+  "hues": [
+    { "hue": 3, "saturation": 0.1, "lightness": -0.03 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": -12, "saturation": -0.18, "lightness": -0.04 },
+    { "hue": -6, "saturation": -0.04, "lightness": 0 },
+    { "hue": -6, "saturation": -0.02, "lightness": -0.02 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0.044, "size": 10, "chroma": 0.4, "shadows": 0.4 },
+  "halation": { "amount": 0.22, "radius": 0.05 }
+}

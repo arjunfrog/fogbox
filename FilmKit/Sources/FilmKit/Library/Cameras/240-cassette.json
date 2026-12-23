@@ -1,0 +1,29 @@
+{
+  "name": "Cassette",
+  "blurb": "Shoulder-mounted memories. Tracking not guaranteed.",
+  "group": "video",
+  "medium": "video",
+  "films": ["oxide", "metal-tape"],
+  "aspects": [[4, 3]],
+  "gate": 6,
+  "focals": [28, 35, 50],
+  "keepsNegative": false,
+  "lens": { "softness": 1.6, "edgeSoftness": 0.6, "vignette": 0.2, "fringing": 0.6, "bloom": 0.1 },
+  "signal": {
+    "style": "tape",
+    "lines": 480,
+    "sharpen": 0.6,
+    "chromaNoise": 0.55,
+    "smear": 0.08,
+    "bleed": 0.02,
+    "wear": 0.8,
+    "scan": 0.7
+  },
+  "stamp": {
+    "style": "osd",
+    "onByDefault": true,
+    "color": [0.95, 0.95, 0.93],
+    "size": 0.052
+  },
+  "motion": { "fps": 30 }
+}

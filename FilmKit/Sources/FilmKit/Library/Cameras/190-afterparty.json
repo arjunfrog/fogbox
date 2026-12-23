@@ -1,0 +1,24 @@
+{
+  "name": "Afterparty",
+  "blurb": "Flash on, blink later. Peachy, bright and a bit noisy.",
+  "group": "digital",
+  "films": ["chip-warm", "chip-cool"],
+  "aspects": [[4, 3], [3, 2]],
+  "gate": 7,
+  "focals": [28, 35],
+  "lens": {
+    "softness": 1.2,
+    "edgeSoftness": 1.2,
+    "vignette": 0.35,
+    "fringing": 1.4,
+    "bloom": 0.14,
+    "bias": 0.18,
+    "flashFalloff": 1.4
+  },
+  "signal": { "style": "sensor", "lines": 1300, "sharpen": 0.5, "chromaNoise": 0.7, "smear": 0.18 },
+  "stamp": {
+    "style": "dots",
+    "color": [1, 0.55, 0.1],
+    "size": 0.028
+  }
+}

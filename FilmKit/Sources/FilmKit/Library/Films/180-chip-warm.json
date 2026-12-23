@@ -1,0 +1,30 @@
+{
+  "name": "Warm Chip",
+  "note": "Party camera sensor. Peachy skin, soft pastels, easy flash.",
+  "iso": 100,
+  "kind": "sensor",
+  "label": ["#F3C7A6", "#D98CA0"],
+  "balance": [0.09, 0.0, -0.03],
+  "couplers": [1.05, -0.03, -0.02, -0.03, 1.03, 0.0, -0.01, -0.04, 1.05],
+  "curve": {
+    "contrast": [0.176, 0.174, 0.172],
+    "grey": [0.516, 0.5, 0.494],
+    "black": [0.044, 0.04, 0.05],
+    "white": [1, 0.99, 0.975],
+    "toe": 2.0,
+    "shoulder": 3.4
+  },
+  "saturation": 0.94,
+  "shadowTint": [0.01, 0.0, 0.008],
+  "highlightTint": [0.006, 0.0, 0.0],
+  "hues": [
+    { "hue": 5, "saturation": -0.02, "lightness": 0.05 },
+    { "hue": -6, "saturation": -0.06, "lightness": 0.04 },
+    { "hue": -6, "saturation": -0.18, "lightness": 0.03 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 8, "saturation": -0.06, "lightness": 0.03 },
+    { "hue": 0, "saturation": 0.05, "lightness": 0.03 }
+  ],
+  "grain": { "amount": 0 },
+  "halation": { "amount": 0.0 }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Reel 16",
+  "blurb": "A wind-up documentary camera.",
+  "group": "video",
+  "medium": "video",
+  "films": ["daylight-250", "kitchen-40", "soot-400"],
+  "aspects": [[4, 3], [16, 9]],
+  "gate": 10.3,
+  "focals": [24, 28, 35, 50],
+  "keepsNegative": false,
+  "lens": {
+    "softness": 1.5,
+    "edgeSoftness": 1.4,
+    "vignette": 0.7,
+    "vignetteShape": 2.4,
+    "fringing": 0.6,
+    "bloom": 0.11
+  },
+  "debris": { "dust": 0.3, "hairs": 0.1, "scratches": 0.25 },
+  "frame": {
+    "style": "gate",
+    "border": [0.012, 0.012, 0.012, 0.012],
+    "corner": 0.05,
+    "wobble": 2.4,
+    "color": [0.012, 0.01, 0.009]
+  },
+  "motion": { "fps": 24, "weave": 2.4, "flicker": 0.035 }
+}

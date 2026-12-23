@@ -1,0 +1,18 @@
+{
+  "name": "Lamplight",
+  "blurb": "Fast lens, movie stock, wet pavements.",
+  "films": ["nocturne-800", "matinee", "soot-400"],
+  "aspects": [[3, 2], [16, 9], [1, 1]],
+  "focals": [35, 50, 77],
+  "lens": {
+    "softness": 0.7,
+    "edgeSoftness": 1.0,
+    "vignette": 0.6,
+    "vignetteShape": 2.2,
+    "fringing": 0.6,
+    "bloom": 0.2,
+    "bias": 0.1
+  },
+  "debris": { "dust": 0.08 },
+  "stamp": { "style": "segment" }
+}

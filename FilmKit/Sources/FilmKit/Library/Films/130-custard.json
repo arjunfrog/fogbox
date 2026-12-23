@@ -1,0 +1,30 @@
+{
+  "name": "Custard",
+  "note": "Peel-apart instant, long faded. Cream highlights, olive shadows.",
+  "iso": 100,
+  "kind": "instant",
+  "label": ["#EED9A0", "#6F6B3C"],
+  "balance": [0.08, 0.03, -0.22],
+  "couplers": [1.0, 0.02, -0.02, 0.01, 1.0, -0.01, 0.02, 0.02, 0.96],
+  "curve": {
+    "contrast": [0.16, 0.156, 0.126],
+    "grey": [0.505, 0.486, 0.42],
+    "black": [0.095, 0.086, 0.082],
+    "white": [0.965, 0.935, 0.8],
+    "toe": 1.4,
+    "shoulder": 1.6
+  },
+  "saturation": 0.84,
+  "shadowTint": [0.004, 0.012, -0.006],
+  "highlightTint": [0.012, 0.006, -0.03],
+  "hues": [
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": -14, "saturation": -0.15, "lightness": 0 },
+    { "hue": -14, "saturation": -0.25, "lightness": 0 },
+    { "hue": -22, "saturation": -0.35, "lightness": 0.03 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0.026, "size": 75, "chroma": 0.35, "shadows": 0.5 },
+  "halation": { "amount": 0.08, "radius": 0.8 }
+}

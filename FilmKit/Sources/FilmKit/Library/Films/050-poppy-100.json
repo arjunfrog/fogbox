@@ -1,0 +1,27 @@
+{
+  "name": "Poppy 100",
+  "note": "Fine grain and loud reds. Made for noon.",
+  "iso": 100,
+  "label": ["#D8412F", "#F3D9CF"],
+  "balance": [0.04, 0.0, 0.03],
+  "couplers": [1.26, -0.19, -0.07, -0.09, 1.18, -0.09, -0.05, -0.17, 1.22],
+  "curve": {
+    "contrast": [0.198, 0.194, 0.194],
+    "grey": [0.456, 0.446, 0.446],
+    "black": [0.014, 0.012, 0.022],
+    "white": [0.985, 0.975, 0.965],
+    "toe": 2.0,
+    "shoulder": 2.0
+  },
+  "saturation": 1.1,
+  "hues": [
+    { "hue": 2, "saturation": 0.12, "lightness": -0.03 },
+    { "hue": -3, "saturation": 0.08, "lightness": 0 },
+    { "hue": -4, "saturation": 0.0, "lightness": -0.05 },
+    { "hue": 4, "saturation": 0.08, "lightness": -0.04 },
+    { "hue": 3, "saturation": 0.1, "lightness": -0.06 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0.02, "size": 11, "chroma": 0.3, "shadows": 0.25 },
+  "halation": { "amount": 0.09, "radius": 0.18 }
+}

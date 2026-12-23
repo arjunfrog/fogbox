@@ -1,0 +1,28 @@
+{
+  "name": "Handout",
+  "blurb": "Flip-out screen, digital tape, family holiday.",
+  "group": "video",
+  "medium": "video",
+  "films": ["metal-tape", "oxide"],
+  "aspects": [[4, 3], [16, 9]],
+  "gate": 5,
+  "focals": [28, 35, 50],
+  "keepsNegative": false,
+  "lens": { "softness": 1.0, "edgeSoftness": 0.5, "vignette": 0.15, "fringing": 0.7, "bloom": 0.05 },
+  "signal": {
+    "style": "tape",
+    "lines": 540,
+    "sharpen": 0.8,
+    "chromaNoise": 0.25,
+    "smear": 0.18,
+    "bleed": 0.007,
+    "wear": 0.05,
+    "scan": 0.25
+  },
+  "stamp": {
+    "style": "osd",
+    "color": [0.96, 0.96, 0.96],
+    "size": 0.04
+  },
+  "motion": { "fps": 30 }
+}

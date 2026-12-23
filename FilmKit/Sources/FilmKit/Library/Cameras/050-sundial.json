@@ -1,0 +1,20 @@
+{
+  "name": "Sundial",
+  "blurb": "A single-use camera that spent all summer on a dashboard.",
+  "films": ["apricot-200", "switchback", "rosewater"],
+  "aspects": [[3, 2], [4, 3]],
+  "focals": [30],
+  "lens": {
+    "softness": 1.6,
+    "edgeSoftness": 3.2,
+    "vignette": 0.9,
+    "vignetteShape": 2.0,
+    "fringing": 1.5,
+    "distortion": 0.06,
+    "bloom": 0.18,
+    "bias": 0.2
+  },
+  "leaks": { "chance": 0.75, "strength": 1.0 },
+  "debris": { "dust": 0.35, "hairs": 0.15 },
+  "stamp": { "style": "segment" }
+}

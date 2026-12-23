@@ -1,0 +1,30 @@
+{
+  "name": "Chalk",
+  "note": "Modern instant film. Milky blacks, cool shade, skin a touch pink.",
+  "iso": 800,
+  "kind": "instant",
+  "label": ["#F7F5F0", "#9FC3D6", "#E9B7B0"],
+  "balance": [-0.03, 0.0, 0.07],
+  "couplers": [1.08, -0.06, -0.02, -0.05, 1.07, -0.02, -0.02, -0.05, 1.07],
+  "curve": {
+    "contrast": [0.196, 0.19, 0.182],
+    "grey": [0.492, 0.5, 0.512],
+    "black": [0.062, 0.07, 0.092],
+    "white": [0.965, 0.97, 0.96],
+    "toe": 1.5,
+    "shoulder": 2.2
+  },
+  "saturation": 0.92,
+  "shadowTint": [-0.01, 0.004, 0.02],
+  "highlightTint": [0.004, 0.002, -0.004],
+  "hues": [
+    { "hue": -4, "saturation": 0.02, "lightness": 0.04 },
+    { "hue": -4, "saturation": -0.12, "lightness": 0.02 },
+    { "hue": 14, "saturation": -0.2, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": -8, "saturation": -0.06, "lightness": 0.03 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0.016, "size": 60, "chroma": 0.3, "shadows": 0.4 },
+  "halation": { "amount": 0.05, "radius": 0.6 }
+}

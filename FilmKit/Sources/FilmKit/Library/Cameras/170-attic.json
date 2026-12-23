@@ -1,0 +1,24 @@
+{
+  "name": "Attic",
+  "blurb": "Instant film found in a box marked 1978.",
+  "group": "instant",
+  "films": ["custard", "rosewater"],
+  "aspects": [[79, 77]],
+  "gate": 79,
+  "focals": [35, 50],
+  "lens": {
+    "softness": 2.4,
+    "edgeSoftness": 3.0,
+    "vignette": 1.0,
+    "vignetteShape": 1.8,
+    "fringing": 1.2,
+    "bloom": 0.2
+  },
+  "debris": { "dust": 0.3, "hairs": 0.1, "scratches": 0 },
+  "frame": {
+    "style": "instant",
+    "border": [0.085, 0.08, 0.25, 0.08],
+    "corner": 0.012,
+    "color": [0.925, 0.9, 0.835]
+  }
+}

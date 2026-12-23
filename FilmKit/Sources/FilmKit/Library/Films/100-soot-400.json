@@ -1,0 +1,24 @@
+{
+  "name": "Soot 400",
+  "note": "Black and white, pushed a stop. Gritty but not crushed.",
+  "iso": 400,
+  "kind": "mono",
+  "label": ["#1B1B1B", "#EDEDED"],
+  "monoMix": [0.36, 0.5, 0.14],
+  "curve": {
+    "contrast": [0.198, 0.198, 0.198],
+    "grey": [0.452, 0.452, 0.452],
+    "black": [0.024, 0.024, 0.024],
+    "white": [0.965, 0.965, 0.965],
+    "toe": 1.7,
+    "shoulder": 1.8
+  },
+  "saturation": 1,
+  "shadowTint": [0.002, 0.0, -0.002],
+  "grain": { "amount": 0.078, "size": 23, "shadows": 0.35 },
+  "halation": {
+    "amount": 0.1,
+    "radius": 0.25,
+    "tint": [1, 1, 1]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Keypad",
+  "note": "Flip phone sensor. Green cast, crushed range, all charm.",
+  "iso": 200,
+  "kind": "sensor",
+  "label": ["#9DB39A", "#3B3F45"],
+  "balance": [-0.08, 0.05, -0.06],
+  "couplers": [0.94, 0.05, 0.01, 0.03, 0.95, 0.02, 0.02, 0.06, 0.92],
+  "curve": {
+    "contrast": [0.214, 0.212, 0.196],
+    "grey": [0.462, 0.486, 0.462],
+    "black": [0.04, 0.05, 0.052],
+    "white": [0.99, 1, 0.97],
+    "toe": 2.4,
+    "shoulder": 4.0
+  },
+  "saturation": 0.8,
+  "shadowTint": [0.0, 0.004, 0.008],
+  "hues": [
+    { "hue": 0, "saturation": -0.08, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": -10, "saturation": -0.1, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0 },
+  "halation": { "amount": 0 }
+}

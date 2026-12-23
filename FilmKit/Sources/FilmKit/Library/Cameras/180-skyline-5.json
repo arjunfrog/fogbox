@@ -1,0 +1,24 @@
+{
+  "name": "Skyline 5",
+  "blurb": "Five megapixels, two batteries, one wrist strap.",
+  "group": "digital",
+  "films": ["chip-cool", "chip-warm"],
+  "aspects": [[4, 3], [3, 2]],
+  "gate": 7,
+  "focals": [28, 35, 50],
+  "lens": {
+    "softness": 0.9,
+    "edgeSoftness": 1.0,
+    "vignette": 0.3,
+    "fringing": 1.6,
+    "bloom": 0.05,
+    "flashFalloff": 1.5
+  },
+  "signal": { "style": "sensor", "lines": 1600, "sharpen": 0.6, "chromaNoise": 0.45, "smear": 0.12 },
+  "stamp": {
+    "style": "dots",
+    "onByDefault": true,
+    "color": [1, 0.62, 0.12],
+    "size": 0.026
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Nocturne 800",
+  "note": "Tungsten movie stock with its backing removed. Street lights grow red halos.",
+  "iso": 800,
+  "label": ["#12233F", "#E23B2E"],
+  "balance": [-0.3, -0.01, 0.28],
+  "couplers": [1.1, -0.07, -0.03, -0.06, 1.1, -0.04, -0.02, -0.08, 1.1],
+  "curve": {
+    "contrast": [0.172, 0.168, 0.16],
+    "grey": [0.446, 0.458, 0.478],
+    "black": [0.022, 0.036, 0.056],
+    "white": [0.985, 0.965, 0.95],
+    "toe": 1.5,
+    "shoulder": 1.6
+  },
+  "saturation": 0.98,
+  "shadowTint": [-0.012, 0.004, 0.014],
+  "highlightTint": [0.018, 0.004, -0.012],
+  "hues": [
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": -6, "saturation": 0.05, "lightness": 0 },
+    { "hue": 14, "saturation": -0.18, "lightness": -0.02 },
+    { "hue": 4, "saturation": 0.02, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0.052, "size": 21, "chroma": 0.5, "shadows": 0.6 },
+  "halation": {
+    "amount": 0.62,
+    "radius": 0.42,
+    "tint": [1.0, 0.17, 0.05]
+  }
+}

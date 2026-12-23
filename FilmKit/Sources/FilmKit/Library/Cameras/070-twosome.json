@@ -1,0 +1,20 @@
+{
+  "name": "Twosome",
+  "blurb": "Half frame. Two pictures share one print, so choose a pair.",
+  "films": ["apricot-200", "harbour-400", "linen-160", "soot-400"],
+  "aspects": [[4, 3]],
+  "gate": 24,
+  "focals": [28, 35, 50],
+  "exposures": 2,
+  "lens": { "softness": 1.1, "edgeSoftness": 1.4, "vignette": 0.55, "fringing": 0.7, "bloom": 0.1 },
+  "leaks": { "chance": 0.1, "strength": 0.6 },
+  "debris": { "dust": 0.22, "hairs": 0.06 },
+  "frame": {
+    "style": "gate",
+    "border": [0, 0, 0, 0],
+    "color": [0.02, 0.018, 0.016],
+    "gap": 0.022,
+    "corner": 0.012
+  },
+  "stamp": { "style": "segment", "size": 0.034 }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Daylight 250",
+  "note": "Documentary cine negative. Soft shoulder, neutral, a little dusty.",
+  "iso": 250,
+  "label": ["#C9D3D6", "#39536B"],
+  "balance": [0.02, 0.01, -0.04],
+  "couplers": [1.06, -0.05, -0.01, -0.03, 1.05, -0.02, -0.01, -0.06, 1.07],
+  "curve": {
+    "contrast": [0.164, 0.162, 0.158],
+    "grey": [0.474, 0.47, 0.456],
+    "black": [0.042, 0.046, 0.05],
+    "white": [0.965, 0.955, 0.925],
+    "toe": 1.5,
+    "shoulder": 1.5
+  },
+  "saturation": 0.92,
+  "shadowTint": [-0.004, 0.004, 0.006],
+  "highlightTint": [0.01, 0.004, -0.01],
+  "hues": [
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": -4, "saturation": -0.2, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 },
+    { "hue": -6, "saturation": -0.08, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0 }
+  ],
+  "grain": { "amount": 0.04, "size": 11, "chroma": 0.4, "shadows": 0.45 },
+  "halation": { "amount": 0.16, "radius": 0.07 }
+}

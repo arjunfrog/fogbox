@@ -214,16 +214,18 @@ kernel void optics(texture2d<float> first [[texture(0)]],
 
     // A display-referred picture has its highlights squeezed into the last few
     // percent. Open them back up so bright lights behave like bright lights.
+    // Going by the weakest channel leaves strong colours alone: going by the
+    // brightest one turns a vivid green towards orange.
     float headroom = u.gain.w;
     if (u.levels.y < 0.5) {
-        float m = saturate(max3(c.r, c.g, c.b));
+        float m = saturate(min3(c.r, c.g, c.b));
         c *= 1 + (headroom - 1) * m * m * m * m;
     }
     c *= u.levels.x;
 
     if (u.attachment.y > 0) {
         float3 d = readLens(second, s, u, u.rotation2, u.crop2, u.levels.w, edge);
-        float m = saturate(max3(d.r, d.g, d.b));
+        float m = saturate(min3(d.r, d.g, d.b));
         if (u.levels.y < 0.5) d *= 1 + (headroom - 1) * m * m * m * m;
         c += d * u.attachment.y;
     }
@@ -449,12 +451,15 @@ kernel void emulsion(texture2d<float> scene [[texture(0)]],
         }
         if (any(abs(shift) > 1e-4)) {
             float weight = smoothstep(0.02, 0.2, hsv.y);
+            // Lightness follows how vivid the colour is. If it did not, almost
+            // grey areas would break into patches as their hue wanders.
+            float vivid = min(2 * hsv.y * hsv.z, 1.0);
             float a = shift.x * weight * 2 * M_PI_F;
             // Rotate around the grey axis: keeps lightness steadier than HSV would.
             float3 k = float3(0.57735);
             float3 v = y - l;
             v = v * cos(a) + cross(k, v) * sin(a) + k * dot(k, v) * (1 - cos(a));
-            y = l + v * (1 + shift.y * weight) + shift.z * weight * 0.5 * (1 - abs(2 * l - 1));
+            y = l + v * (1 + shift.y * weight) + shift.z * vivid * 0.5 * (1 - abs(2 * l - 1));
         }
     }
 
@@ -474,6 +479,8 @@ kernel void emulsion(texture2d<float> scene [[texture(0)]],
         float2 g2 = float2x2(0.8, 0.6, -0.6, 0.8) * g;
         float3 n = grainField(g / cell, seed) * 0.72 + grainField(g2 / (cell * 1.9) + 77, seed + 13) * 0.55;
         n = mix(float3(n.g), n, u.grain.z);
+        // Mixing two fields averages some of the grain away. Put it back.
+        n.rb /= length(float2(1 - u.grain.z, u.grain.z));
         l = luma(y);
         float mid = sqrt(saturate(4 * l * (1 - l)));
         float dark = (1 - l) * smoothstep(0.0, 0.12, l);

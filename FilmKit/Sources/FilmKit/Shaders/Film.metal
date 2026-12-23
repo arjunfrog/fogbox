@@ -7,7 +7,7 @@ struct Optics {
     float4 crop;         // origin.xy, size.xy in source uv
     float4 rotation2;
     float4 crop2;
-    float4 frame;        // width, height, aspect, time
+    float4 frame;        // width, height, aspect, corner shade in stops
     float4 lens;         // softness, edgeSoftness, fringing, distortion
     float4 falloff;      // vignette, shape, flash falloff, exposure (all stops but shape)
     float4 gain;         // white balance gains, headroom
@@ -241,7 +241,8 @@ kernel void optics(texture2d<float> first [[texture(0)]],
         c = mix(c * mix(float3(1), u.gel.rgb, 0.6), lit, saturate(reach * u.gel.w));
     }
 
-    float stops = u.falloff.w - u.falloff.x * pow(edge, u.falloff.y) - u.falloff.z * edge * edge;
+    float stops = u.falloff.w - u.falloff.x * pow(edge, u.falloff.y) - u.falloff.z * edge * edge
+                - u.frame.w * pow(max(edge - 0.8, 0.0) / 0.2, 1.5);
     c = c * exp2(stops) * mask + rim * 0.18;
     out.write(float4(min(c, 64.0), 1), gid);
 }

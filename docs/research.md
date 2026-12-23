@@ -38,7 +38,7 @@ For each camera, the settings Fogbox already has for a film (curves, layer mixin
 | --- | --- | --- | --- | --- |
 | CPM35 | Weekender, Spruce 200 | 2.3 | 1.9 | 2.8 |
 | Classic U | Paloma, Marlin 400 | 5.1 | 4.4 | 7.9 |
-| HOGA | Magpie, Damson 100 | 3.5 | 2.9 | 4.7 |
+| HOGA | Magpie, Damson 100 | 3.5 | 2.8 | 4.8 |
 | Inst C | Pip, Skim | 2.7 | 2.3 | 3.4 |
 
 Differences are CIEDE2000, where about 2 is just visible side by side. Everyday colours leaves out the most vivid ones. For the last column the fit was run once without 27 of the colours and then checked on those.
@@ -48,7 +48,7 @@ Other things the charts showed:
 - None of the four adds a red glow around highlights
 - CPM35 has fine grain that is strongest in the shadows, and blacks lifted to a dark teal
 - Classic U and Inst C have larger grain that is strongest in the midtones, cool greys and warm blacks
-- HOGA is sharp in the middle, blurs towards the corners, and has almost no grain in black or white
+- HOGA is sharp in the middle, blurs towards the corners, falls off steeply to dark round corners, and has almost no grain in black or white
 - Classic U pulls most strong greens to one green and most strong reds to one orange red. Fogbox does not reproduce that, and its largest errors are in those colours
 
 This is one export per camera at one setting. The match has not been checked on ordinary photographs, on pictures taken inside Dazz Cam, or on any of its other cameras.

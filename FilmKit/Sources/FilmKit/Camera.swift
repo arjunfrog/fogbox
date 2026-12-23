@@ -70,6 +70,9 @@ public struct Camera: Codable, Hashable, Identifiable, Sendable {
         public var vignette: Float = 0.5
         /// How late the falloff starts. Higher keeps the middle clean.
         public var vignetteShape: Float = 2.4
+        /// More light lost past four fifths of the way to the corner, in stops at
+        /// the corner. For lenses that barely cover the frame.
+        public var cornerShade: Float = 0
         /// Lateral colour fringing, in thousandths of the short edge at the corner.
         public var fringing: Float = 0.4
         /// Positive is barrel distortion.

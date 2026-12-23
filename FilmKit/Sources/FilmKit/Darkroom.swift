@@ -182,7 +182,7 @@ public final class Darkroom {
         // 1. Optics
         var o = OpticsUniforms()
         (o.rotation, o.crop, o.levels.z) = Self.placement(of: negative, aspect: aspect, outputHeight: h)
-        o.frame = [w, h, aspect, Float(time)]
+        o.frame = [w, h, aspect, camera.lens.cornerShade]
         o.lens = [camera.lens.softness, camera.lens.edgeSoftness, camera.lens.fringing, camera.lens.distortion]
         var stops = recipe.exposure + camera.lens.bias
         if recipe.attachment == .nd { stops -= 2 }

@@ -11,12 +11,14 @@ import Testing
         #expect(library.films.count == 25)
     }
 
-    @Test func couplersKeepGreyNeutral() {
+    @Test func matricesKeepGreyNeutral() {
         for film in library.films {
-            #expect(film.couplers.count == 9, "\(film.id)")
-            for row in 0..<3 {
-                let sum = film.couplers[row * 3..<row * 3 + 3].reduce(0, +)
-                #expect(abs(sum - 1) < 0.011, "\(film.id) row \(row) sums to \(sum)")
+            for matrix in [film.separation, film.couplers] {
+                #expect(matrix.count == 9, "\(film.id)")
+                for row in 0..<3 {
+                    let sum = matrix[row * 3..<row * 3 + 3].reduce(0, +)
+                    #expect(abs(sum - 1) < 0.011, "\(film.id) row \(row) sums to \(sum)")
+                }
             }
         }
     }
@@ -126,6 +128,20 @@ import Testing
     @Test func vividColoursKeepTheirHue() throws {
         let p = pixel(try plain(flat(0.5, 1, 0)), 0.5, 0.5)
         #expect(abs(p.x - 128) <= 10, "\(p)")
+    }
+
+    /// Marlin 400 turns a range of vivid greens into one.
+    @Test func separationGathersVividColours() throws {
+        let camera = library.camera("plain"), film = library.film("marlin-400")
+        var r = Recipe(camera: camera, film: film, seed: 1)
+        r.grain = 0
+        let greens = try [0, 0.25, 0.5].map { red in
+            pixel(try darkroom.print([flat(red, 1, 0)], camera: camera, film: film, recipe: r, longEdge: 240), 0.5, 0.5)
+        }
+        for c in 0..<3 {
+            let values = greens.map { $0[c] }
+            #expect(values.max()! - values.min()! <= 10, "\(greens)")
+        }
     }
 
     /// Selective colour must not split almost grey areas into patches.

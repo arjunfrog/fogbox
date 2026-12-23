@@ -22,6 +22,10 @@ public struct Film: Codable, Hashable, Identifiable, Sendable {
     public var curve = Curve()
     /// Per-channel exposure offset in stops, applied before the curve.
     public var balance: RGB = .zero
+    /// Row-major 3x3 matrix in linear light, before the curve. Rows should sum
+    /// to 1. Negative values push colours apart, and light below zero is cut
+    /// off, so a range of vivid colours can end up as one.
+    public var separation: [Float] = [1, 0, 0, 0, 1, 0, 0, 0, 1]
     /// Row-major 3x3 matrix in log exposure space. Rows should sum to 1 so that
     /// neutral greys stay neutral. This stands in for interlayer couplers.
     public var couplers: [Float] = [1, 0, 0, 0, 1, 0, 0, 0, 1]

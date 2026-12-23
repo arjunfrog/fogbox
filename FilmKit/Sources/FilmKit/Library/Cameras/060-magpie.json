@@ -8,12 +8,12 @@
   "lens": {
     "softness": 0.3,
     "edgeSoftness": 6,
-    "vignette": 1.15,
+    "vignette": 1.13,
     "vignetteShape": 1.2,
     "fringing": 1,
     "distortion": 0.012,
     "bloom": 0,
-    "cornerShade": 1.82
+    "cornerShade": 1.92
   },
   "leaks": { "chance": 0.4, "strength": 0.9, "hue": -0.15 },
   "debris": { "dust": 0.2, "hairs": 0.08 }

@@ -25,6 +25,9 @@ struct EmulsionUniforms {
     var black = F4.zero
     var white = F4.zero
     var balance = F4.zero
+    var separation0 = F4.zero
+    var separation1 = F4.zero
+    var separation2 = F4.zero
     var couplers0 = F4.zero
     var couplers1 = F4.zero
     var couplers2 = F4.zero

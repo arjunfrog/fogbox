@@ -235,6 +235,10 @@ public final class Darkroom {
         e.black = c.black.packed(max(film.saturation * (1 + recipe.saturation), 0))
         e.white = c.white.packed(recipe.fade)
         e.balance = film.balance.packed(film.kind == .mono ? 1 : 0)
+        let mix = film.separation
+        e.separation0 = [mix[0], mix[1], mix[2], 0]
+        e.separation1 = [mix[3], mix[4], mix[5], 0]
+        e.separation2 = [mix[6], mix[7], mix[8], 0]
         let m = film.couplers
         e.couplers0 = [m[0], m[1], m[2], 0]
         e.couplers1 = [m[3], m[4], m[5], 0]

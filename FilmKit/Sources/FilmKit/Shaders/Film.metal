@@ -23,6 +23,9 @@ struct Emulsion {
     float4 black;        // rgb, saturation
     float4 white;        // rgb, fade
     float4 balance;      // rgb stops, 1 if mono
+    float4 separation0;
+    float4 separation1;
+    float4 separation2;
     float4 couplers0;
     float4 couplers1;
     float4 couplers2;
@@ -425,6 +428,8 @@ kernel void emulsion(texture2d<float> scene [[texture(0)]],
     }
 
     if (u.balance.w > 0.5) e = float3(max(dot(e, u.mono.rgb), 0.0));
+
+    e = float3(dot(u.separation0.rgb, e), dot(u.separation1.rgb, e), dot(u.separation2.rgb, e));
 
     // Stops from middle grey, then the couplers and the characteristic curve.
     float3 x = log2(max(e, 0.0002) / 0.18) + u.balance.rgb;

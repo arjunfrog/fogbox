@@ -3,25 +3,26 @@
   "note": "Violet greys, olive blacks and hardly any grain. Likes flat light.",
   "iso": 100,
   "label": ["#6B5B73", "#1C1704", "#DADADC"],
-  "couplers": [1.051, -0.044, -0.007, 0.018, 0.956, 0.025, 0.019, -0.005, 0.987],
+  "separation": [0.838, 0.063, 0.099, 0.031, 0.773, 0.196, -0.061, 0.118, 0.943],
+  "couplers": [1.115, -0.12, 0.004, 0.046, 0.972, -0.018, 0.168, -0.119, 0.95],
   "curve": {
-    "contrast": [0.216, 0.161, 0.156],
-    "grey": [0.481, 0.47, 0.495],
-    "black": [0.064, 0.107, 0.071],
-    "white": [0.884, 0.854, 0.802],
-    "toe": 2.96,
-    "shoulder": 5.58
+    "contrast": [0.214, 0.17, 0.19],
+    "grey": [0.466, 0.449, 0.496],
+    "black": [0.01, 0.038, 0.001],
+    "white": [0.867, 0.822, 0.863],
+    "toe": 2.72,
+    "shoulder": 4.13
   },
-  "saturation": 0.783,
-  "shadowTint": [0.02, -0.058, -0.12],
-  "highlightTint": [-0.016, 0.049, 0.12],
+  "saturation": 1.263,
+  "shadowTint": [0.075, 0.014, -0.044],
+  "highlightTint": [-0.0, 0.12, 0.026],
   "hues": [
-    { "hue": 14.4, "saturation": 0.53, "lightness": 0.12 },
-    { "hue": 2.1, "saturation": 0.52, "lightness": 0.38 },
-    { "hue": 8.6, "saturation": 0.17, "lightness": 0.39 },
-    { "hue": -8.1, "saturation": -0.05, "lightness": 0.43 },
-    { "hue": -17.9, "saturation": 0.56, "lightness": 0.55 },
-    { "hue": -16.4, "saturation": 0.36, "lightness": 0.57 }
+    { "hue": 7.0, "saturation": 0.0, "lightness": 0.12 },
+    { "hue": -0.9, "saturation": 0.01, "lightness": 0.35 },
+    { "hue": 8.0, "saturation": -0.21, "lightness": 0.33 },
+    { "hue": -0.4, "saturation": -0.2, "lightness": 0.36 },
+    { "hue": -6.4, "saturation": 0.14, "lightness": 0.05 },
+    { "hue": -8.1, "saturation": 0.25, "lightness": -0.01 }
   ],
   "grain": { "amount": 0.0135, "size": 52, "chroma": 0.3, "shadows": 0.2 },
   "halation": { "amount": 0 }

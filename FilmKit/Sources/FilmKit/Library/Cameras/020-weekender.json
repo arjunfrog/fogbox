@@ -7,8 +7,8 @@
   "lens": {
     "softness": 2.4,
     "edgeSoftness": 0,
-    "vignette": 1.33,
-    "vignetteShape": 2.1,
+    "vignette": 1.34,
+    "vignetteShape": 2.3,
     "fringing": 0,
     "bloom": 0
   },

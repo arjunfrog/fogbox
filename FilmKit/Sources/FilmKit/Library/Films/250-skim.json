@@ -4,25 +4,26 @@
   "iso": 800,
   "kind": "instant",
   "label": ["#8FA0B3", "#E3E1E4", "#2A1A10"],
-  "couplers": [1.029, -0.029, 0.0, 0.01, 1.006, -0.017, -0.006, -0.003, 1.009],
+  "separation": [1.048, -0.071, 0.023, 0.008, 0.926, 0.066, -0.05, -0.072, 1.121],
+  "couplers": [1.035, -0.05, 0.016, 0.006, 1.001, -0.007, 0.009, 0.063, 0.927],
   "curve": {
-    "contrast": [0.285, 0.208, 0.218],
-    "grey": [0.565, 0.539, 0.671],
-    "black": [0.085, 0.101, 0.076],
-    "white": [0.992, 0.806, 0.966],
-    "toe": 2.33,
-    "shoulder": 2.58
+    "contrast": [0.264, 0.228, 0.248],
+    "grey": [0.539, 0.58, 0.676],
+    "black": [0.094, 0.087, 0.0],
+    "white": [0.921, 0.862, 0.944],
+    "toe": 2.16,
+    "shoulder": 2.32
   },
-  "saturation": 0.591,
-  "shadowTint": [0.008, -0.049, -0.093],
-  "highlightTint": [-0.075, 0.052, -0.035],
+  "saturation": 0.631,
+  "shadowTint": [-0.005, -0.038, -0.041],
+  "highlightTint": [0.002, 0.018, -0.031],
   "hues": [
-    { "hue": 15.6, "saturation": 0.63, "lightness": 0.07 },
-    { "hue": -6.4, "saturation": 0.45, "lightness": -0.12 },
-    { "hue": -3.7, "saturation": 0.31, "lightness": -0.47 },
-    { "hue": 4.4, "saturation": -0.03, "lightness": 0.1 },
-    { "hue": -12.8, "saturation": 0.24, "lightness": 0.24 },
-    { "hue": 14.1, "saturation": -0.01, "lightness": 0.51 }
+    { "hue": 10.7, "saturation": 0.56, "lightness": 0.24 },
+    { "hue": -11.8, "saturation": 0.04, "lightness": 0.03 },
+    { "hue": 2.1, "saturation": 0.02, "lightness": -0.39 },
+    { "hue": 4.9, "saturation": -0.08, "lightness": 0.06 },
+    { "hue": -8.9, "saturation": 0.26, "lightness": -0.09 },
+    { "hue": 18.4, "saturation": 0.09, "lightness": 0.32 }
   ],
   "grain": { "amount": 0.0175, "size": 47, "chroma": 0.38, "shadows": 0.1 },
   "halation": { "amount": 0 }

@@ -1,7 +1,7 @@
 {
   "name": "Greenhouse",
   "blurb": "Disposable with a flash. Best after dark, best with friends.",
-  "films": ["harbour-400", "apricot-200", "rosewater"],
+  "films": ["harbour-400", "apricot-200", "rosewater", "juniper-400"],
   "aspects": [[3, 2], [4, 3]],
   "focals": [32],
   "lens": {

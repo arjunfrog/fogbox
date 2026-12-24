@@ -216,7 +216,7 @@ struct ShootView: View {
                 .accessibilityLabel("Camera: \(kit.camera.name)")
                 .accessibilityHint("Opens the shelf")
                 Button { sheet = .film } label: {
-                    CanisterArt(name: kit.film.name, iso: kit.film.iso, kind: kit.film.kind.rawValue, label: kit.film.label)
+                    CanisterArt(id: kit.film.id)
                         .frame(width: 33)
                         .frame(width: 44)
                         .contentShape(.rect)

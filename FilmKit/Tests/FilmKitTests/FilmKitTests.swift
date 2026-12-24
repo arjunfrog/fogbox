@@ -8,7 +8,7 @@ import Testing
 
     @Test func everyFileLoads() {
         #expect(library.cameras.count == 26)
-        #expect(library.films.count == 25)
+        #expect(library.films.count == 31)
     }
 
     @Test func matricesKeepGreyNeutral() {

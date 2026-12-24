@@ -1,0 +1,30 @@
+{
+  "name": "Juniper 400",
+  "note": "Everyday negative on glossy paper. Clean greens, deep blues, firm contrast.",
+  "iso": 400,
+  "label": ["#2F6B4F", "#F1EBD8"],
+  "balance": [0.025, 0, 0],
+  "separation": [0.812, 0.138, 0.05, 0.065, 0.926, 0.009, 0, 0.051, 0.949],
+  "couplers": [1, -0.001, 0.001, 0.092, 0.812, 0.096, -0.02, 0.151, 0.869],
+  "curve": {
+    "contrast": [0.265, 0.273, 0.275],
+    "grey": [0.463, 0.475, 0.471],
+    "black": [0.001, 0.06, 0.037],
+    "white": [0.905, 0.949, 0.99],
+    "toe": 1.99,
+    "shoulder": 1.83
+  },
+  "saturation": 0.932,
+  "shadowTint": [-0.009, -0.025, -0.01],
+  "highlightTint": [0.078, 0.039, 0.053],
+  "hues": [
+    { "hue": -0.7, "saturation": 0.04, "lightness": 0.02 },
+    { "hue": -0.6, "saturation": 0.03, "lightness": 0.03 },
+    { "hue": 0.2, "saturation": -0.09, "lightness": 0 },
+    { "hue": 2.5, "saturation": 0.01, "lightness": 0.01 },
+    { "hue": 0.7, "saturation": -0.02, "lightness": 0 },
+    { "hue": 0, "saturation": 0, "lightness": 0.07 }
+  ],
+  "grain": { "amount": 0.0154, "size": 16, "chroma": 0.5, "shadows": 0.3 },
+  "halation": { "amount": 0.06, "radius": 0.22 }
+}

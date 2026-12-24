@@ -1,0 +1,19 @@
+{
+  "name": "Flint 400",
+  "note": "Classic black and white on plain paper. Long greys and grain you can see.",
+  "iso": 400,
+  "kind": "mono",
+  "label": ["#2B2B2D", "#C9C6BE"],
+  "monoMix": [0.228, 0.455, 0.317],
+  "balance": [0, 0, 0],
+  "curve": {
+    "contrast": [0.198, 0.198, 0.198],
+    "grey": [0.47, 0.47, 0.47],
+    "black": [0.033, 0.033, 0.033],
+    "white": [1.077, 1.077, 1.077],
+    "toe": 1.93,
+    "shoulder": 1.92
+  },
+  "grain": { "amount": 0.0424, "size": 18, "chroma": 0, "shadows": 0.3 },
+  "halation": { "amount": 0.05, "radius": 0.2 }
+}

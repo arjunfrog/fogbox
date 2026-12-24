@@ -1,0 +1,30 @@
+{
+  "name": "Parlour 400",
+  "note": "Portrait negative on soft paper. Warm greys, firm blacks, calm skin.",
+  "iso": 400,
+  "label": ["#E9D3B8", "#8C4A3A"],
+  "balance": [0.003, 0, 0],
+  "separation": [0.807, 0.155, 0.038, 0.099, 0.724, 0.177, 0.001, 0.053, 0.946],
+  "couplers": [1, -0.001, 0.001, 0.038, 0.877, 0.085, 0.003, 0.034, 0.963],
+  "curve": {
+    "contrast": [0.245, 0.229, 0.249],
+    "grey": [0.502, 0.489, 0.484],
+    "black": [0.061, 0.033, 0.043],
+    "white": [0.978, 0.988, 0.965],
+    "toe": 1.96,
+    "shoulder": 1.88
+  },
+  "saturation": 0.897,
+  "shadowTint": [0.001, 0, 0],
+  "highlightTint": [0.025, 0.02, 0.023],
+  "hues": [
+    { "hue": -0.1, "saturation": 0.07, "lightness": 0.05 },
+    { "hue": -1, "saturation": -0.01, "lightness": 0 },
+    { "hue": -0.1, "saturation": -0.04, "lightness": -0.01 },
+    { "hue": 2.7, "saturation": 0, "lightness": 0.01 },
+    { "hue": 0, "saturation": 0.02, "lightness": 0.02 },
+    { "hue": 0.1, "saturation": 0.01, "lightness": 0.01 }
+  ],
+  "grain": { "amount": 0.0145, "size": 15, "chroma": 0.5, "shadows": 0.3 },
+  "halation": { "amount": 0.04, "radius": 0.2 }
+}

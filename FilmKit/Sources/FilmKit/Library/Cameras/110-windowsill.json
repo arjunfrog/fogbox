@@ -1,7 +1,7 @@
 {
   "name": "Windowsill",
   "blurb": "Slides in card mounts. Hold one up to the window.",
-  "films": ["vale-50", "poppy-100", "kitchen-40"],
+  "films": ["vale-50", "poppy-100", "kitchen-40", "brickyard-64"],
   "aspects": [[3, 2]],
   "focals": [28, 35, 50],
   "lens": { "softness": 0.5, "edgeSoftness": 0.6, "vignette": 0.4, "fringing": 0.3, "bloom": 0.05 },

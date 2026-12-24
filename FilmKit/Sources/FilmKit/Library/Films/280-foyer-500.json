@@ -1,0 +1,30 @@
+{
+  "name": "Foyer 500",
+  "note": "Movie negative on projection print. Cool shade, cream highlights, true blacks.",
+  "iso": 500,
+  "label": ["#1F3A4D", "#E8C27A"],
+  "balance": [0.031, 0, 0.052],
+  "separation": [0.842, 0.125, 0.033, 0.117, 0.758, 0.125, 0, 0.104, 0.896],
+  "couplers": [1.005, -0.005, 0, 0.026, 0.95, 0.024, -0.009, 0.013, 0.996],
+  "curve": {
+    "contrast": [0.212, 0.195, 0.159],
+    "grey": [0.447, 0.473, 0.476],
+    "black": [0, 0.024, 0.035],
+    "white": [0.855, 0.971, 0.893],
+    "toe": 2.08,
+    "shoulder": 1.97
+  },
+  "saturation": 0.784,
+  "shadowTint": [-0.024, -0.056, -0.09],
+  "highlightTint": [0.079, 0.034, 0.011],
+  "hues": [
+    { "hue": 0.3, "saturation": 0.01, "lightness": 0.06 },
+    { "hue": -1.2, "saturation": 0.01, "lightness": 0 },
+    { "hue": 0.2, "saturation": -0.03, "lightness": 0 },
+    { "hue": 2.1, "saturation": 0.01, "lightness": 0 },
+    { "hue": -1.3, "saturation": 0, "lightness": 0.03 },
+    { "hue": 0, "saturation": 0.01, "lightness": 0.03 }
+  ],
+  "grain": { "amount": 0.0174, "size": 15, "chroma": 0.5, "shadows": 0.4 },
+  "halation": { "amount": 0.02, "radius": 0.2 }
+}

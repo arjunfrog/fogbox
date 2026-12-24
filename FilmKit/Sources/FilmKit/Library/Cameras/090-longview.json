@@ -1,7 +1,7 @@
 {
   "name": "Longview",
   "blurb": "A panoramic body for coastlines and long tables.",
-  "films": ["vale-50", "linen-160", "nocturne-800", "quartz-100"],
+  "films": ["vale-50", "linen-160", "nocturne-800", "quartz-100", "brickyard-64"],
   "aspects": [[65, 24], [2, 1]],
   "gate": 65,
   "focals": [24, 28, 35],

@@ -2,7 +2,7 @@
   "name": "Pip",
   "blurb": "Card-sized instant prints. Shake if you must.",
   "group": "instant",
-  "films": ["skim", "chalk", "custard", "soot-400"],
+  "films": ["skim", "chalk", "custard", "soot-400", "picnic-100"],
   "aspects": [[62, 46]],
   "gate": 62,
   "focals": [35, 50],

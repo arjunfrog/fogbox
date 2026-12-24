@@ -64,5 +64,5 @@ Halation, grain and curve values of the other cameras, video frame rates, the ef
 | Lock Screen and Control Center launch | Not built |
 | 3D camera | A short sideways burst played back and forth. No depth data |
 | Prices | None. Every camera is open |
-| Layout, names, drawings | Made for Fogbox |
-| Looks | Four films fitted to exported charts, the rest made by eye |
+| Layout, names, models | Made for Fogbox |
+| Looks | Four films fitted to exported charts, six to film datasheets, the rest made by eye |

@@ -2,7 +2,7 @@
   "name": "Pip Square",
   "blurb": "The same film with room to breathe.",
   "group": "instant",
-  "films": ["skim", "chalk", "custard", "soot-400"],
+  "films": ["skim", "chalk", "custard", "soot-400", "picnic-100"],
   "aspects": [[1, 1]],
   "gate": 62,
   "focals": [28, 35, 50],

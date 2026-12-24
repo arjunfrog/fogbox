@@ -1,7 +1,7 @@
 {
   "name": "Inkwell",
   "blurb": "Monochrome street camera. Contrast first, questions later.",
-  "films": ["quartz-100", "soot-400"],
+  "films": ["quartz-100", "soot-400", "flint-400"],
   "aspects": [[3, 2], [4, 3], [1, 1], [16, 9]],
   "focals": [28, 35, 50],
   "lens": {

@@ -1,7 +1,7 @@
 {
   "name": "Twosome",
   "blurb": "Half frame. Two pictures share one print, so choose a pair.",
-  "films": ["apricot-200", "harbour-400", "linen-160", "soot-400"],
+  "films": ["apricot-200", "harbour-400", "linen-160", "soot-400", "juniper-400"],
   "aspects": [[4, 3]],
   "gate": 24,
   "focals": [28, 35, 50],

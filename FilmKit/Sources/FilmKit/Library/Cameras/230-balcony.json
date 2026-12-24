@@ -3,7 +3,7 @@
   "blurb": "Wide screen, warm faces, teal nights.",
   "group": "video",
   "medium": "video",
-  "films": ["matinee", "nocturne-800", "daylight-250"],
+  "films": ["matinee", "nocturne-800", "daylight-250", "foyer-500"],
   "aspects": [[2.39, 1], [16, 9]],
   "gate": 24.9,
   "focals": [24, 35, 50, 77],

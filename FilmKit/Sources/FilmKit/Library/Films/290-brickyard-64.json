@@ -1,0 +1,31 @@
+{
+  "name": "Brickyard 64",
+  "note": "Old slide film. Dense reds, violet shade and deep blacks. Expose with care.",
+  "iso": 64,
+  "kind": "slide",
+  "label": ["#B5342A", "#F3C64B"],
+  "balance": [0, 0, 0.041],
+  "separation": [0.809, 0.129, 0.062, 0.03, 0.92, 0.05, 0.017, 0.042, 0.941],
+  "couplers": [0.993, 0.002, 0.005, 0.033, 0.961, 0.006, -0.001, 0.053, 0.948],
+  "curve": {
+    "contrast": [0.201, 0.221, 0.192],
+    "grey": [0.463, 0.483, 0.509],
+    "black": [0.017, 0, 0],
+    "white": [0.998, 1, 0.976],
+    "toe": 2.06,
+    "shoulder": 1.94
+  },
+  "saturation": 0.809,
+  "shadowTint": [-0.008, -0.023, -0.039],
+  "highlightTint": [0.025, 0.019, 0.036],
+  "hues": [
+    { "hue": 0.1, "saturation": 0, "lightness": 0.04 },
+    { "hue": 0, "saturation": 0.04, "lightness": 0.02 },
+    { "hue": -0.2, "saturation": 0, "lightness": 0.01 },
+    { "hue": 0.4, "saturation": 0, "lightness": 0 },
+    { "hue": 0.4, "saturation": -0.11, "lightness": 0.02 },
+    { "hue": 3.2, "saturation": -0.04, "lightness": 0.05 }
+  ],
+  "grain": { "amount": 0.0135, "size": 10, "chroma": 0.4, "shadows": 0.3 },
+  "halation": { "amount": 0.03, "radius": 0.18 }
+}

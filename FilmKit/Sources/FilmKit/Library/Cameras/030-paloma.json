@@ -1,7 +1,7 @@
 {
   "name": "Paloma",
   "blurb": "A pocket rangefinder that flatters everyone.",
-  "films": ["marlin-400", "linen-160", "apricot-200", "poppy-100", "quartz-100"],
+  "films": ["marlin-400", "linen-160", "apricot-200", "poppy-100", "quartz-100", "parlour-400"],
   "aspects": [[3, 2], [4, 3], [1, 1], [16, 9]],
   "focals": [35, 40, 50],
   "lens": {

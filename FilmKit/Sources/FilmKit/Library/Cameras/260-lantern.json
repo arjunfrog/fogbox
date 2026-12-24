@@ -3,7 +3,7 @@
   "blurb": "A slide projector on a living room wall.",
   "group": "video",
   "medium": "video",
-  "films": ["kitchen-40", "vale-50", "rosewater"],
+  "films": ["kitchen-40", "vale-50", "rosewater", "brickyard-64"],
   "aspects": [[3, 2], [1, 1]],
   "gate": 36,
   "focals": [28, 35, 50],

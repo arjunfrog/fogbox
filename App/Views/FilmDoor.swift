@@ -79,7 +79,7 @@ struct FilmStrip: View {
                     let isOn = film.id == selection
                     Button { selection = film.id } label: {
                         VStack(spacing: 6) {
-                            CanisterArt(name: film.name, iso: film.iso, kind: film.kind.rawValue, label: film.label)
+                            CanisterArt(id: film.id)
                                 .frame(width: 58)
                                 .scaleEffect(isOn ? 1 : 0.86)
                             Text(film.name)

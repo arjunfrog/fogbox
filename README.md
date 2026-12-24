@@ -6,7 +6,7 @@
 <h3 align="center">A free, open source film camera for iPhone.</h3>
 
 <p align="center">
-  <img src="docs/images/app.jpg" alt="The viewfinder, the camera shelf, the darkroom and the roll" width="100%" />
+  <img src="docs/images/app.jpg" alt="The viewfinder, the camera shelf, the film door and the darkroom" width="100%" />
 </p>
 
 <p align="center">
@@ -23,14 +23,14 @@
 
 Pick a camera, load a film, take the picture. The viewfinder shows the finished look live, so what you see is what you get.
 
-Fogbox is an open source alternative to closed apps such as Dazz Cam. It covers the same ground, but the name, interface, camera drawings and renderer were all made for this project. Four of the films were tuned to [match test charts exported from Dazz Cam](docs/research.md#measured-from-exported-charts). The other 21 are our own.
+Fogbox is an open source alternative to closed apps such as Dazz Cam. It covers the same ground, but the name, interface, camera models and renderer were all made for this project. Four of the films were tuned to [match test charts exported from Dazz Cam](docs/research.md#measured-from-exported-charts). Six more were fitted to [published film datasheets](docs/rendering.md#films-fitted-to-datasheets). The other 21 were made by eye.
 
 Every camera is included. There is no account, no subscription, no ads and no tracking, and the app makes no network requests of its own.
 
 ## Highlights
 
 - **26 cameras.** 35mm, medium format, toy, disposable, half frame, slide, instant, early digital, 8mm, 16mm, cinema and tape.
-- **25 films and sensors.** Each with its own curves, colour, grain and glow.
+- **31 films and sensors.** Each with its own curves, colour, grain and glow.
 - **Live viewfinder.** Frames, grain and light leaks are drawn while you compose.
 - **Kept negatives.** Develop a picture again later with another film, exposure or white balance.
 - **A darkroom.** Curves, tone, selective colour, and presets you can save.
@@ -83,7 +83,7 @@ Every camera is included. There is no account, no subscription, no ads and no tr
 </details>
 
 <details>
-<summary><b>All 25 films and sensors</b></summary>
+<summary><b>All 31 films and sensors</b></summary>
 
 | Film | |
 | --- | --- |
@@ -112,6 +112,12 @@ Every camera is included. There is no account, no subscription, no ads and no tr
 | **Marlin 400** | Steel blue greys over warm blacks, and reds that lean to orange. |
 | **Damson 100** | Violet greys, olive blacks and hardly any grain. Likes flat light. |
 | **Skim** | Instant film with the cream taken off. Cool, soft and a little faded. |
+| **Parlour 400** | Portrait negative on soft paper. Warm greys, firm blacks, calm skin. |
+| **Juniper 400** | Everyday negative on glossy paper. Clean greens, deep blues, firm contrast. |
+| **Foyer 500** | Movie negative on projection print. Cool shade, cream highlights, true blacks. |
+| **Brickyard 64** | Old slide film. Dense reds, violet shade and deep blacks. Expose with care. |
+| **Picnic 100** | Peel-apart instant, fresh from the box. Bright, with rosy shadows. |
+| **Flint 400** | Classic black and white on plain paper. Long greys and grain you can see. |
 
 </details>
 
@@ -123,7 +129,7 @@ Every camera is included. There is no account, no subscription, no ads and no tr
 | ✅ App in the iPhone simulator | Covered by UI tests, with sample pictures |
 | 🧪 Real iPhones | Not tried yet: focus, exposure, flash, RAW, sound, heat |
 | 🧪 iPad | Builds, but has not been tried |
-| 🧪 Film looks | Four films measured against Dazz Cam charts, 21 made by eye. None measured from real film |
+| 🧪 Film looks | Four films fitted to Dazz Cam charts, six to film datasheets, 21 made by eye. None measured from real film |
 | 🚧 Lock Screen launch, collages, depth-based 3D | Not built |
 
 There is no App Store or TestFlight build yet. For now you build it yourself.
@@ -161,7 +167,8 @@ The `Fogbox` scheme also has UI tests that walk through the app in the simulator
 | [`FilmKit/`](FilmKit) | The renderer, a Swift package built on Metal |
 | [`FilmKit/Sources/FilmKit/Library`](FilmKit/Sources/FilmKit/Library) | Every camera and film, each a small JSON file |
 | [`FilmKit/Sources/filmlab`](FilmKit/Sources/filmlab) | A command line tool that develops pictures on a Mac |
-| [`App/`](App) | The iPhone app: capture, the roll, the interface and the camera drawings |
+| [`App/`](App) | The iPhone app: capture, the roll, the interface and the rendered icons |
+| [`Tools/Artwork/`](Tools/Artwork) | Blender models for the cameras, film packs and app icon |
 
 - [How a picture is made](docs/rendering.md)
 - [Adding a film or a camera](docs/adding-a-film.md)

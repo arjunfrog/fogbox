@@ -27,7 +27,19 @@ Then add `overcast-200` to the `films` list of each camera that should take it.
 
 ## A camera
 
-Add a file to `Library/Cameras`. The fields are described in `Camera.swift`. The first film and the first aspect are the defaults. Then add a drawing for the id in `App/Art`.
+Add a file to `Library/Cameras`. The fields are described in `Camera.swift`. The first film and the first aspect are the defaults. Add a model for the id in [Tools/Artwork](../Tools/Artwork). Film cameras live in `cameras.py`, digital and instant cameras in `special.py`, and video cameras in `movies.py`.
+
+## Render the artwork
+
+The app ships with rendered PNGs. Blender is only needed when changing the artwork. Film packs use the film's name, ISO, kind and label colours.
+
+From the project root, run Blender 5.3 in the background with a sample count and the ids to render. Use `icon` for the home-screen icon. Leave out the ids to rebuild the whole set.
+
+```sh
+blender -b --factory-startup --python-exit-code 1 -P Tools/Artwork/render.py -- 28 weekender apricot-200
+```
+
+Check the changed image sets in `App/Assets.xcassets` and include them with the model or film changes. The labels use Arial Bold on macOS and Blender's built-in font elsewhere.
 
 ## Look at it
 

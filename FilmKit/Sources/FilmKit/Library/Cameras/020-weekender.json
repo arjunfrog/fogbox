@@ -1,7 +1,7 @@
 {
   "name": "Weekender",
   "blurb": "Point, shoot, get the prints back on Thursday.",
-  "films": ["spruce-200", "apricot-200", "harbour-400", "poppy-100", "rosewater", "soot-400"],
+  "films": ["spruce-200", "apricot-200", "harbour-400", "poppy-100", "rosewater", "soot-400", "juniper-400", "parlour-400"],
   "aspects": [[3, 2], [4, 3], [1, 1], [16, 9]],
   "focals": [28, 35, 50],
   "lens": {

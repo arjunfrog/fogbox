@@ -10,4 +10,6 @@ The sample pictures in `App/Resources/Samples` come from Wikimedia Commons and a
 
 The pictures in `docs/images` are made from these.
 
-Camera drawings, canister labels, the date stamp digits and the app icon were made for this project.
+Six films were fitted to prints calculated with [spectral_film_lut](https://github.com/JanLohse/spectral_film_lut) by Jan Lohse, used under the MIT licence. [How a picture is made](docs/rendering.md#films-fitted-to-datasheets) has the details.
+
+Camera models, canister labels, the date stamp digits and the app icon were made for this project.

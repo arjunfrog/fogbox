@@ -1,7 +1,7 @@
 {
   "name": "Lamplight",
   "blurb": "Fast lens, movie stock, wet pavements.",
-  "films": ["nocturne-800", "matinee", "soot-400"],
+  "films": ["nocturne-800", "matinee", "soot-400", "foyer-500"],
   "aspects": [[3, 2], [16, 9], [1, 1]],
   "focals": [35, 50, 77],
   "lens": {

@@ -140,7 +140,7 @@ final class Kit {
         shift += 1
         let mine = shift
         phase = .starting
-        whereabouts.isOn = preferences.location
+        whereabouts.isOn = preferences.geotagCopies
         posture.start()
         if !posture.isAvailable { UIDevice.current.beginGeneratingDeviceOrientationNotifications() }
         rescue()
@@ -194,7 +194,7 @@ final class Kit {
     private var hasFailed: Bool { if case .failed = phase { true } else { false } }
 
     func applySettings() async {
-        whereabouts.isOn = preferences.location
+        whereabouts.isOn = preferences.geotagCopies
         if camera.isVideo { await askForSound() }
         configureFeed()
     }
@@ -394,10 +394,10 @@ final class Kit {
             if camera.medium == .wiggle {
                 let burst = try await burst(count: 6, every: 0.09)
                 let frame = Frame(kind: .wiggle, recipe: recipe())
-                develop { try await $0.wiggle(frame, burst) }
+                develop(place: whereabouts.place) { try await $0.wiggle(frame, burst) }
             } else if camera.interval > 0 {
                 let burst = try await burst(count: camera.exposures, every: Double(camera.interval))
-                finish(burst.map { Exposure(source: .frame(FeedFrame(negative: $0, time: .zero))) })
+                finish(burst.map { Exposure(source: .frame(FeedFrame(negative: $0, time: .zero))) }, place: whereabouts.place)
             } else {
                 var shot = ShutterSettings(flash: flash, quality: preferences.quality)
                 if !limits.qualities.contains(shot.quality) { shot.quality = .standard }
@@ -468,9 +468,9 @@ final class Kit {
         let shots = pending
         dropPending()
         if isDouble, camera.exposures == 1 {
-            finish([shots[0]], second: shots[1])
+            finish([shots[0]], second: shots[1], place: whereabouts.place)
         } else {
-            finish(shots)
+            finish(shots, place: whereabouts.place)
         }
     }
 
@@ -481,17 +481,17 @@ final class Kit {
         finder.setTaken([])
     }
 
-    private func finish(_ exposures: [Exposure], second: Exposure? = nil) {
+    private func finish(_ exposures: [Exposure], second: Exposure? = nil, place: CLLocation? = nil) {
         let frame = Frame(recipe: recipe()), keep = preferences.keepNegatives, decoder = preferences.decoder
-        develop { try await $0.file(frame, exposures, second: second, keepNegative: keep, decoder: decoder) }
+        develop(place: place) { try await $0.file(frame, exposures, second: second, keepNegative: keep, decoder: decoder) }
         // Every frame on the roll gets its own grain, dust and luck.
         seed = .random(in: 1 ... .max)
         refresh()
     }
 
-    private func develop(_ work: @escaping @Sendable (Lab) async throws -> Frame) {
+    private func develop(place: CLLocation? = nil, _ work: @escaping @Sendable (Lab) async throws -> Frame) {
         developing += 1
-        let lab = lab, place = preferences.location ? whereabouts.place : nil
+        let lab = lab
         // Time to get the negative onto the disk if the app is closed right away.
         let allowance = Allowance()
         Task {
@@ -529,10 +529,11 @@ final class Kit {
         guard preferences.saveToPhotos, !isSimulated else { return }
         do {
             // The setting may have been turned off while this was developing.
-            try await PhotoLibrary.save(frame, place: preferences.location ? place : nil)
+            try await PhotoLibrary.save(frame, place: preferences.geotagCopies ? place : nil)
         } catch PhotoLibrary.Problem.denied {
             // Asking again after every picture would be a nuisance.
             preferences.saveToPhotos = false
+            whereabouts.isOn = false
             notice = .init(text: PhotoLibrary.Problem.denied.localizedDescription, opensSettings: true)
         } catch {
             notice = .init(text: error.localizedDescription)
@@ -569,7 +570,7 @@ final class Kit {
         let frame = Frame(kind: .clip, recipe: recipe())
         do {
             if let url = try await finder.stopRecording() {
-                develop { try await $0.file(frame, clip: url) }
+                develop(place: whereabouts.place) { try await $0.file(frame, clip: url) }
             } else {
                 notice = .init(text: String(localized: "That clip was too short to keep."))
             }

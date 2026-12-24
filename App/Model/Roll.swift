@@ -78,11 +78,24 @@ final class Roll {
         try? Self.save(frame)
     }
 
-    func delete(_ ids: Set<Frame.ID>) {
-        for frame in frames where ids.contains(frame.id) {
-            try? FileManager.default.removeItem(at: frame.folder)
+    func delete(_ ids: Set<Frame.ID>) -> Set<Frame.ID> {
+        var failed: Set<Frame.ID> = []
+        frames.removeAll { frame in
+            guard ids.contains(frame.id) else { return false }
+            // Move the whole frame first so interrupted cleanup cannot leave a broken print on the roll.
+            let discarded = URL.temporaryDirectory.appending(path: frame.id.uuidString)
+            do {
+                try FileManager.default.moveItem(at: frame.folder, to: discarded)
+                try? FileManager.default.removeItem(at: discarded)
+                return true
+            } catch CocoaError.fileNoSuchFile where !FileManager.default.fileExists(atPath: frame.folder.path) {
+                return true
+            } catch {
+                failed.insert(frame.id)
+                return false
+            }
         }
-        frames.removeAll { ids.contains($0.id) }
+        return failed
     }
 
     nonisolated static func save(_ frame: Frame) throws {

@@ -77,6 +77,9 @@ final class WalkthroughTests: XCTestCase {
         app.buttons["Delete"].tap()
         app.buttons.matching(identifier: "Delete").allElementsBoundByIndex.last?.tap()
         sleep(1)
+        app.launch()
+        XCTAssertTrue(shutter.waitForExistence(timeout: 20))
+        waitForPrints(before)
     }
 
     func testHalfFrameNeedsTwoPictures() {

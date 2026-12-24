@@ -43,8 +43,19 @@ targets:
         INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: Fogbox adds the place to pictures it copies to Photos.
     scheme:
       testTargets:
+        - FogboxTests
         - FogboxUITests
         - package: FilmKit/FilmKitTests
+  FogboxTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: Fogbox
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.fogbox.FogboxTests
+        GENERATE_INFOPLIST_FILE: YES
   FogboxUITests:
     type: bundle.ui-testing
     platform: iOS

@@ -38,7 +38,7 @@ struct SettingsView: View {
                     Toggle("Copy to Photos", isOn: $p.saveToPhotos)
                     if PhotoLibrary.isDenied { RefusedNote(text: "Fogbox is not allowed to add to Photos.") }
                     Toggle("Add location to the copy", isOn: $p.location).disabled(!p.saveToPhotos)
-                    if p.location, kit.whereabouts.isDenied { RefusedNote(text: "Fogbox is not allowed to use your location.") }
+                    if p.geotagCopies, kit.whereabouts.isDenied { RefusedNote(text: "Fogbox is not allowed to use your location.") }
                 }
                 Section("Viewfinder") {
                     Picker("Grid", selection: $p.grid) {
@@ -72,7 +72,7 @@ struct SettingsView: View {
             .toolbar { Button("Done") { dismiss() } }
         }
         .tint(.vermilionInk)
-        .onChange(of: p.location) { _, on in kit.whereabouts.isOn = on }
+        .onChange(of: p.geotagCopies) { _, on in kit.whereabouts.isOn = on }
         .onDisappear { Task { await kit.applySettings() } }
     }
 }

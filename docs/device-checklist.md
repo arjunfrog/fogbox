@@ -19,6 +19,10 @@ The simulator has no camera, so none of this has been tried. Please open an issu
 - [ ] Shoot RAW at 50 mm and above. The print should have the same framing as the finder.
 - [ ] Flash, coloured flash, and the torch during clips.
 
+**Photos and location**
+- [ ] Turn on Copy to Photos and Add location to the copy. Take a picture and check its location in Photos. Import a picture without a location and check that its new copy has no location.
+- [ ] Turn off Copy to Photos. Check that Fogbox stops using location and stays off after a relaunch. Turn copying back on and check that location resumes.
+
 **Clips**
 - [ ] Sound is in time and starts with the picture.
 - [ ] Take a phone call while recording. The clip up to then should be on the roll.

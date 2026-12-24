@@ -49,6 +49,7 @@ final class Preferences {
     var steady: Bool { didSet { Self.store.set(steady, forKey: "steady") } }
     var sound: Bool { didSet { Self.store.set(sound, forKey: "sound") } }
     var location: Bool { didSet { Self.store.set(location, forKey: "location") } }
+    var geotagCopies: Bool { saveToPhotos && location }
     var level: Bool { didSet { Self.store.set(level, forKey: "level") } }
     var grid: Grid { didSet { Self.store.set(grid.rawValue, forKey: "grid") } }
     var quality: PhotoQuality { didSet { Self.store.set(quality.rawValue, forKey: "quality") } }

@@ -31,6 +31,7 @@ struct RollView: View {
     @State private var selection: Set<Frame.ID> = []
     @State private var opened: Frame.ID?
     @State private var asksToDelete = false
+    @State private var deletionFailed = false
 
     private var frames: [Frame] {
         kit.roll.frames.filter { (camera == nil || $0.recipe.camera == camera) && (!onlyFavourites || $0.isFavourite) }
@@ -52,6 +53,11 @@ struct RollView: View {
             .navigationTitle(isSelecting ? "\(selection.count) selected" : "Roll")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { bar }
+            .alert("Could not delete all selected items", isPresented: $deletionFailed) {
+                Button("OK") {}
+            } message: {
+                Text("The items still selected could not be deleted.")
+            }
             .navigationDestination(item: $opened) { FramePager(kit: kit, frames: frames.map(\.id), current: $0) }
         }
         .tint(.vermilionInk)
@@ -124,9 +130,9 @@ struct RollView: View {
                     .disabled(selection.isEmpty)
                     .confirmationDialog("Delete \(selection.count) from the roll?", isPresented: $asksToDelete, titleVisibility: .visible) {
                         Button("Delete", role: .destructive) {
-                            kit.roll.delete(selection)
-                            selection = []
-                            isSelecting = false
+                            selection = kit.roll.delete(selection)
+                            isSelecting = !selection.isEmpty
+                            deletionFailed = !selection.isEmpty
                         }
                     } message: { Text("This deletes the prints and their negatives. Copies in Photos stay.") }
             } else {
@@ -151,6 +157,7 @@ struct FramePager: View {
     @State var current: Frame.ID
     @State private var isDeveloping = false
     @State private var asksToDelete = false
+    @State private var deletionFailed = false
     @Environment(\.dismiss) private var dismiss
 
     init(kit: Kit, frames: [Frame.ID], current: Frame.ID) {
@@ -203,13 +210,17 @@ struct FramePager: View {
                                 let next = frames.firstIndex(of: current).flatMap { i in
                                     frames.dropFirst(i + 1).first ?? frames.prefix(i).last
                                 }
-                                kit.roll.delete([frame.id])
+                                guard kit.roll.delete([frame.id]).isEmpty else {
+                                    deletionFailed = true
+                                    return
+                                }
                                 if let next { current = next } else { dismiss() }
                             }
                         } message: { Text("This deletes the print and its negative. Copies in Photos stay.") }
                 }
             }
         }
+        .alert("Could not delete this item", isPresented: $deletionFailed) { Button("OK") {} }
         .fullScreenCover(isPresented: $isDeveloping) {
             if let frame { DarkroomView(kit: kit, frame: frame) }
         }
